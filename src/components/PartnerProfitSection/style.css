@@ -1,0 +1,212 @@
+.partner-profit {
+  width: 100%;
+  background: #fffdfa;
+  min-height: calc(100svh - var(--header-height));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.partner-profit__inner {
+  width: min(1600px, calc(100% - 72px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 54px;
+  align-items: center;
+  padding: 72px 0;
+}
+
+/* ── right column — text ── */
+
+.partner-profit__content {
+  display: flex;
+  flex-direction: column;
+}
+
+.partner-profit__title {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(36px, 3.4vw, 56px);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  color: #17171D;
+}
+
+.partner-profit__title span {
+  color: #FF4D16;
+}
+
+.partner-profit__description {
+  margin: 20px 0 0;
+  max-width: 560px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.55;
+  color: #667085;
+}
+
+.partner-profit__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 32px;
+  padding: 0 30px;
+  height: 54px;
+  border: 0;
+  border-radius: 14px;
+  background: #FF4D16;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  align-self: flex-start;
+  transition: background 0.2s ease, transform 0.2s ease;
+  box-shadow: 0 8px 24px rgba(255, 77, 22, 0.18);
+}
+
+.partner-profit__cta:hover {
+  background: #E94510;
+  transform: translateY(-1px);
+}
+
+.partner-profit__benefits {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.partner-profit__benefit {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: #667085;
+}
+
+.partner-profit__benefit-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(123, 0, 28, 0.07);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #7B001C;
+  flex-shrink: 0;
+}
+
+.partner-profit__benefit-sep {
+  width: 1px;
+  height: 16px;
+  background: rgba(0, 0, 0, 0.12);
+}
+
+/* ── left column — grid of cards ── */
+
+.partner-profit__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 16px;
+}
+
+.partner-profit__card {
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 18px;
+  padding: 24px;
+  min-height: 160px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.partner-profit__card--accent {
+  background: #fff7f4;
+}
+
+.partner-profit__card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.07);
+}
+
+.partner-profit__card-title {
+  margin: 20px 0 0;
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #17171D;
+  line-height: 1.2;
+}
+
+.partner-profit__card-desc {
+  margin: 8px 0 0;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: #667085;
+  flex: 1;
+}
+
+/* ── responsive ── */
+
+@media (max-width: 1280px) {
+  .partner-profit__inner {
+    width: min(1360px, calc(100% - 48px));
+    gap: 40px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .partner-profit__inner {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .partner-profit__content {
+    order: -1;
+    max-width: 640px;
+  }
+}
+
+@media (max-width: 640px) {
+  .partner-profit__inner {
+    width: calc(100% - 32px);
+    gap: 40px;
+    padding: 64px 0;
+  }
+
+  .partner-profit__title {
+    font-size: clamp(32px, 9vw, 44px);
+  }
+
+  .partner-profit__description {
+    font-size: 15px;
+  }
+
+  .partner-profit__cta {
+    width: 100%;
+    justify-content: center;
+    align-self: stretch;
+  }
+
+  .partner-profit__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .partner-profit__card {
+    min-height: 0;
+  }
+}

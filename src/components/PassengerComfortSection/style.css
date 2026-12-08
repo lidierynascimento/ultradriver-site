@@ -1,0 +1,241 @@
+.passenger-comfort {
+  background: #fffdfa;
+  padding-top: 122px;
+  padding-bottom: 82px;
+  min-height: calc(100svh - var(--header-height));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.passenger-comfort__inner {
+  width: min(1400px, calc(100% - 72px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.9fr 1.35fr;
+  gap: 54px;
+  align-items: center;
+}
+
+/* ── left column ── */
+
+.passenger-comfort__content {
+  display: flex;
+  flex-direction: column;
+}
+
+.passenger-comfort__title {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(36px, 3.4vw, 56px);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  color: #17171D;
+}
+
+.passenger-comfort__title span {
+  color: #FF4D16;
+}
+
+.passenger-comfort__description {
+  margin: 20px 0 0;
+  max-width: 560px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.55;
+  color: #667085;
+}
+
+.passenger-comfort__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 32px;
+  padding: 0 30px;
+  height: 54px;
+  border: 0;
+  border-radius: 14px;
+  background: #FF4D16;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  align-self: flex-start;
+  transition: background 0.2s ease, transform 0.2s ease;
+  box-shadow: 0 8px 24px rgba(255, 77, 22, 0.18);
+}
+
+.passenger-comfort__cta:hover {
+  background: #E94510;
+  transform: translateY(-1px);
+}
+
+.passenger-comfort__benefits {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.passenger-comfort__benefit {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: #667085;
+}
+
+.passenger-comfort__benefit svg {
+  color: #FF4D16;
+}
+
+.passenger-comfort__benefit-sep {
+  width: 1px;
+  height: 14px;
+  background: rgba(0, 0, 0, 0.12);
+}
+
+/* ── right column — grid ── */
+
+.passenger-comfort__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.passenger-comfort__card {
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 18px;
+  padding: 24px;
+  min-height: 235px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.passenger-comfort__card--accent {
+  background: rgba(255, 77, 22, 0.03);
+}
+
+.passenger-comfort__card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.07);
+}
+
+.passenger-comfort__card-title {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #17171D;
+  line-height: 1.2;
+}
+
+.passenger-comfort__card-desc {
+  margin: 8px 0 0;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: #667085;
+  flex: 1;
+}
+
+.passenger-comfort__card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.passenger-comfort__tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.03);
+}
+
+.passenger-comfort__tag-icon {
+  color: #FF4D16;
+}
+
+.passenger-comfort__tag-label {
+  font-family: 'Poppins', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  color: #17171D;
+}
+
+.passenger-comfort__tag-sub {
+  font-family: 'Poppins', sans-serif;
+  font-size: 10px;
+  font-weight: 400;
+  color: #667085;
+}
+
+/* ── responsive ── */
+
+@media (max-width: 1280px) {
+  .passenger-comfort__inner {
+    width: min(1200px, calc(100% - 48px));
+    gap: 40px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .passenger-comfort__inner {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .passenger-comfort__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .passenger-comfort__content {
+    max-width: 640px;
+  }
+}
+
+@media (max-width: 640px) {
+  .passenger-comfort {
+    padding: 98px 0 58px;
+  }
+
+  .passenger-comfort__inner {
+    width: calc(100% - 32px);
+    gap: 32px;
+  }
+
+  .passenger-comfort__title {
+    font-size: clamp(32px, 9vw, 44px);
+  }
+
+  .passenger-comfort__cta {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .passenger-comfort__benefits {
+    gap: 8px;
+  }
+
+  .passenger-comfort__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .passenger-comfort__card {
+    min-height: 0;
+  }
+}

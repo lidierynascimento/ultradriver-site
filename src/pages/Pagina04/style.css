@@ -1,0 +1,132 @@
+.pagina04 {
+  padding: 64px 0 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: calc(100svh - var(--header-height));
+}
+
+.pagina04__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-bottom: 64px;
+}
+
+.pagina04__card {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pagina04__card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card);
+}
+
+.pagina04__icon {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 18px;
+  background: rgba(247, 91, 36, 0.1);
+  color: var(--color-orange);
+}
+
+.pagina04__card-title {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.pagina04__card-desc {
+  font-size: 15px;
+  color: var(--color-muted);
+  line-height: 1.7;
+}
+
+.pagina04__cta {
+  background: linear-gradient(135deg, var(--color-orange) 0%, var(--color-orange-dark) 100%);
+  border-radius: var(--radius-xl);
+  padding: 64px 48px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 72px;
+}
+
+.pagina04__cta-title {
+  font-size: 38px;
+  color: var(--color-white);
+}
+
+.pagina04__cta-desc {
+  font-size: 17px;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 440px;
+}
+
+.pagina04__cta-actions {
+  display: flex;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.pagina04__cta-actions .button--primary {
+  background: var(--color-white);
+  color: var(--color-orange);
+  box-shadow: none;
+}
+
+.pagina04__cta-actions .button--secondary {
+  background: transparent;
+  border-color: var(--color-white);
+  color: var(--color-white);
+  box-shadow: none;
+}
+
+.pagina04__cta-actions .button--secondary:hover {
+  background: var(--color-white);
+  color: var(--color-orange);
+}
+
+@media (max-width: 1023px) {
+  .pagina04__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .pagina04 {
+    padding: 40px 0 0;
+  }
+
+  .pagina04__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pagina04__cta {
+    padding: 48px 24px;
+  }
+
+  .pagina04__cta-title {
+    font-size: 30px;
+  }
+
+  .pagina04__cta-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .pagina04__cta-actions .button {
+    width: 100%;
+  }
+}
