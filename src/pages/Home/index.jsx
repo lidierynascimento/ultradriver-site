@@ -12,6 +12,7 @@ import {
 
 import PassengerComfortSection from '../../components/PassengerComfortSection';
 import PartnerProfitSection from '../../components/PartnerProfitSection';
+import CategorySelectionSection from '../../components/CategorySelectionSection';
 import './style.css';
 
 const categories = [
@@ -63,6 +64,8 @@ export default function Home() {
       <PassengerComfortSection />
 
       <PartnerProfitSection />
+
+      <CategorySelectionSection />
     </main>
   );
 }

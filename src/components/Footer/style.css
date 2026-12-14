@@ -50,7 +50,7 @@
 
 .footer__logo-img {
   display: block;
-  width: min(280px, 100%);
+  width: min(220px, 100%);
   height: auto;
   object-fit: contain;
 }
@@ -104,12 +104,12 @@
 }
 
 .footer__social:hover {
-  color: var(--color-orange);
+  color: var(--color-accent-text);
   background: #fff;
 }
 
 .footer__social-whatsapp:hover svg {
-  color: var(--color-orange);
+  color: var(--color-accent-text);
 }
 
 .footer__column h3 {
@@ -140,7 +140,7 @@
 }
 
 .footer__column li a:hover {
-  color: #f75b24;
+  color: var(--color-accent-text);
 }
 
 .footer__download {
@@ -337,9 +337,9 @@
   height: 16px;
 }
 
-.footer__top-btn:hover {
-  background: var(--color-orange);
-  color: #fff;
+ .footer__top-btn:hover {
+  background: var(--color-lime);
+  color: var(--color-charcoal);
 }
 
 @media (max-width: 1100px) {

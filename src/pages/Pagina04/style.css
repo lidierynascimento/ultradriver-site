@@ -36,8 +36,8 @@
   width: 58px;
   height: 58px;
   border-radius: 18px;
-  background: rgba(247, 91, 36, 0.1);
-  color: var(--color-orange);
+  background: rgba(199, 245, 0, 0.1);
+  color: var(--color-accent-text);
 }
 
 .pagina04__card-title {
@@ -52,7 +52,7 @@
 }
 
 .pagina04__cta {
-  background: linear-gradient(135deg, var(--color-orange) 0%, var(--color-orange-dark) 100%);
+  background: linear-gradient(135deg, var(--color-lime) 0%, #D8F76A 100%);
   border-radius: var(--radius-xl);
   padding: 64px 48px;
   text-align: center;
@@ -65,12 +65,12 @@
 
 .pagina04__cta-title {
   font-size: 38px;
-  color: var(--color-white);
+  color: var(--color-charcoal);
 }
 
 .pagina04__cta-desc {
   font-size: 17px;
-  color: rgba(255, 255, 255, 0.9);
+  color: rgba(17, 24, 17, 0.82);
   max-width: 440px;
 }
 
@@ -82,20 +82,20 @@
 
 .pagina04__cta-actions .button--primary {
   background: var(--color-white);
-  color: var(--color-orange);
+  color: var(--color-accent-text);
   box-shadow: none;
 }
 
 .pagina04__cta-actions .button--secondary {
   background: transparent;
-  border-color: var(--color-white);
-  color: var(--color-white);
+  border-color: var(--color-charcoal);
+  color: var(--color-charcoal);
   box-shadow: none;
 }
 
 .pagina04__cta-actions .button--secondary:hover {
-  background: var(--color-white);
-  color: var(--color-orange);
+  background: var(--color-charcoal);
+  color: var(--color-white);
 }
 
 @media (max-width: 1023px) {

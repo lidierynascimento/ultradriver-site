@@ -12,13 +12,13 @@
 }
 
 .button--primary {
-  background-color: var(--color-orange);
-  color: var(--color-white);
-  box-shadow: 0 8px 20px rgba(247, 91, 36, 0.28);
+  background-color: var(--color-lime);
+  color: var(--color-charcoal);
+  box-shadow: 0 8px 20px rgba(199, 245, 0, 0.28);
 }
 
 .button--primary:hover {
-  background-color: var(--color-orange-dark);
+  background-color: var(--color-lime-dark);
   transform: translateY(-1px);
 }
 
@@ -30,17 +30,17 @@
 }
 
 .button--secondary:hover {
-  border-color: var(--color-orange);
-  color: var(--color-orange);
+  border-color: var(--color-accent-text);
+  color: var(--color-accent-text);
 }
 
 .button--outline {
   background-color: transparent;
-  color: var(--color-orange);
-  border: 1.5px solid var(--color-orange);
+  color: var(--color-accent-text);
+  border: 1.5px solid var(--color-lime);
 }
 
 .button--outline:hover {
-  background-color: var(--color-orange);
-  color: var(--color-white);
+  background-color: var(--color-lime);
+  color: var(--color-charcoal);
 }

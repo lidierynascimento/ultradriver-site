@@ -1,8 +1,10 @@
 :root {
-  --color-orange: #0D7D3B;
-  --color-orange-dark: #075C2D;
+  --color-orange: #586F00;
+  --color-orange-dark: #465A00;
   --color-burgundy: #06130A;
   --color-lime: #C7F500;
+  --color-lime-dark: #A7D000;
+  --color-accent-text: #586F00;
   --color-charcoal: #111811;
   --color-text: #29342B;
   --color-muted: #68736A;

@@ -14,7 +14,7 @@
 .category-card:hover {
   transform: translateY(-4px);
   box-shadow: var(--shadow-card);
-  border-color: rgba(247, 91, 36, 0.4);
+  border-color: rgba(199, 245, 0, 0.4);
 }
 
 .category-card__icon {
@@ -23,8 +23,8 @@
   width: 60px;
   height: 60px;
   border-radius: 18px;
-  background: rgba(247, 91, 36, 0.1);
-  color: var(--color-orange);
+  background: rgba(199, 245, 0, 0.1);
+  color: var(--color-accent-text);
 }
 
 .category-card__label {

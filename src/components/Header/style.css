@@ -32,8 +32,8 @@
 
 .header__logo-mark {
   display: block;
-  width: 220px;
-  flex: 0 1 220px;
+  width: 180px;
+  flex: 0 1 180px;
 }
 
 .header__logo-mark img {
@@ -63,8 +63,8 @@
 
 .header__link--active,
 .header__link:hover {
-  background: var(--color-orange);
-  color: #fff;
+  background: var(--color-lime);
+  color: var(--color-charcoal);
 }
 
 .header__trigger-button {
@@ -81,12 +81,12 @@
 
 .header__trigger--strong,
 .header__trigger:hover {
-  background: var(--color-orange);
+  background: var(--color-lime);
 }
 
 .header__trigger--strong .header__trigger-button,
 .header__trigger:hover .header__trigger-button {
-  color: #fff;
+  color: var(--color-charcoal);
 }
 
 .header__chevron {
@@ -136,7 +136,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--color-orange);
+  color: var(--color-accent-text);
 }
 
 .header__mega-grid {
@@ -161,8 +161,8 @@
 }
 
 .header__mega-link:hover {
-  background: rgba(247, 91, 36, 0.08);
-  color: var(--color-orange);
+  background: rgba(199, 245, 0, 0.08);
+  color: var(--color-accent-text);
 }
 
 .header__mega-group {
@@ -190,8 +190,8 @@
 }
 
 .header__mega-sub-link:hover {
-  background: rgba(255, 90, 36, 0.08);
-  color: #ff5a24;
+  background: rgba(199, 245, 0, 0.08);
+  color: var(--color-accent-text);
 }
 
 .header__mega-footer {
@@ -201,7 +201,7 @@
   gap: 8px;
   padding: 12px 16px;
   border-top: 1px solid var(--color-border);
-  background: rgba(247, 91, 36, 0.05);
+  background: rgba(199, 245, 0, 0.05);
 }
 
 .header__social-pill {
@@ -239,7 +239,7 @@
 }
 
 .header__mega-help a {
-  color: var(--color-orange);
+  color: var(--color-accent-text);
   transition: color 0.15s ease;
 }
 
@@ -275,11 +275,11 @@
 }
 
 .header__mobile-link:hover {
-  color: var(--color-orange);
+  color: var(--color-accent-text);
 }
 
 .header__mobile-link--active {
-  background: var(--color-orange);
+  background: var(--color-lime);
   color: #fff;
 }
 
@@ -323,8 +323,8 @@
 }
 
 .header__mobile-sub:hover {
-  background: rgba(247, 91, 36, 0.08);
-  color: var(--color-orange);
+  background: rgba(199, 245, 0, 0.08);
+  color: var(--color-accent-text);
 }
 
 .header__mobile-group {
