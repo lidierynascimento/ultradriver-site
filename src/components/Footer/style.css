@@ -1,8 +1,29 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
 .footer {
+  position: relative;
   width: 100%;
+  padding-top: 2px;
   font-family: 'Poppins', sans-serif;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  z-index: 5;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    #C7F500 0%,
+    #A7D000 18%,
+    #6BBB00 38%,
+    #248D2D 56%,
+    #A7D000 78%,
+    #C7F500 100%
+  );
 }
 
 .footer__top {
@@ -22,9 +43,21 @@
   background-repeat: no-repeat;
   background-position: center bottom;
   background-size: 100% auto;
-  filter: hue-rotate(58deg) saturate(1.42) brightness(1.04);
+  filter: hue-rotate(58deg) saturate(1.42) brightness(1.04) drop-shadow(0 0 1px rgba(199, 245, 0, 0.62)) drop-shadow(0 2px 3px rgba(74, 133, 0, 0.28));
   opacity: 0.86;
   pointer-events: none;
+}
+
+.footer__top::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 46%;
+  height: 100%;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 78% 58%, rgba(199, 245, 0, 0.16), transparent 68%);
+  z-index: 0;
 }
 
 .footer__top-inner {
