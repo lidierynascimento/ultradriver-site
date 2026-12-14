@@ -51,7 +51,7 @@
 }
 
 .home-hero__title strong {
-  color: #F75B24;
+  color: #0D7D3B;
   font-weight: 700;
 }
 
@@ -101,7 +101,7 @@
   width: 26px;
   height: 26px;
   stroke-width: 2;
-  color: #F75B24;
+  color: #0D7D3B;
 }
 
 .home-hero__category span {
@@ -127,7 +127,7 @@
   height: 54px;
   border: 0;
   border-radius: 999px;
-  background: #F75B24;
+  background: #0D7D3B;
   color: #fff;
   font-family: 'Poppins', sans-serif;
   font-size: 1rem;
@@ -142,7 +142,7 @@
 }
 
 .home-hero__cta:hover {
-  background: #E94D1B;
+  background: #075C2D;
   transform: translateY(-2px);
 }
 

@@ -40,7 +40,7 @@
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #FF4D16;
+  color: #0D7D3B;
   background: rgba(255, 77, 22, 0.08);
   padding: 8px 18px;
   border-radius: 999px;
@@ -57,7 +57,7 @@
 }
 
 .routes-timeline__title span {
-  color: #FF4D16;
+  color: #0D7D3B;
 }
 
 .routes-timeline__description {
@@ -84,7 +84,7 @@
   bottom: 0;
   width: 2px;
   transform: translateX(-50%);
-  background: #7B001C;
+  background: #06130A;
   opacity: 0.85;
 }
 
@@ -116,7 +116,7 @@
   height: 48px;
   transform: translate(-50%, -50%);
   border-radius: 50%;
-  background: #7B001C;
+  background: #06130A;
   color: #FFFFFF;
   display: flex;
   align-items: center;
@@ -171,7 +171,7 @@
   height: 52px;
   border-radius: 16px;
   background: rgba(255, 77, 22, 0.1);
-  color: #FF4D16;
+  color: #0D7D3B;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -186,7 +186,7 @@
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.04em;
-  color: #FF4D16;
+  color: #0D7D3B;
   background: rgba(255, 77, 22, 0.1);
   padding: 6px 14px;
   border-radius: 999px;
@@ -235,7 +235,7 @@
   height: 17px;
   border-radius: 50%;
   background: rgba(255, 77, 22, 0.1);
-  color: #FF4D16;
+  color: #0D7D3B;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -302,7 +302,7 @@
   margin-bottom: 28px;
   padding: 18px 28px;
   border-radius: 22px;
-  background: linear-gradient(135deg, #FF4D16 0%, #FF6A2A 100%);
+  background: linear-gradient(135deg, #0D7D3B 0%, #0D7D3B 100%);
 }
 
 .routes-more-strip__item {
@@ -322,7 +322,7 @@
   width: 58px;
   height: 58px;
   border-radius: 50%;
-  background: #7B001C;
+  background: #06130A;
   border: 2px solid rgba(255, 255, 255, 0.85);
   color: #FFFFFF;
   display: grid;

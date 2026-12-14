@@ -126,14 +126,13 @@ function Header() {
         <nav className="header__inner">
           <Link to="/" className="header__logo" onClick={closeMenu}>
             <span className="header__logo-mark">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <circle cx="12" cy="12" r="11" fill="#F75B24" />
-                <path d="M7 15c2-4 4-6 5-6s3 2 5 6" stroke="#fff" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-                <circle cx="7.5" cy="16" r="1.3" fill="#fff" />
-                <circle cx="16.5" cy="16" r="1.3" fill="#fff" />
-              </svg>
+              <img src="/images/ultra-driver-pin-u.png" alt="" />
             </span>
-            <span className="header__logo-text">mobili<span className="header__logo-accent">d</span>ade</span>
+            <span className="header__logo-text">
+              <span>ULTRA</span>
+              <span className="header__logo-accent">DRIVER</span>
+              <small className="header__logo-region">PARÁ</small>
+            </span>
           </Link>
 
           <div className="header__nav" onMouseLeave={clearHover}>

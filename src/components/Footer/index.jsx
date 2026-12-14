@@ -2,7 +2,6 @@ import { Link } from 'react-router-dom'
 import { Leaf, ChevronUp } from 'lucide-react'
 import appStoreIcon from '../../assets/icons/appstore-icon.png'
 import googlePlayIcon from '../../assets/icons/googleplay-icon.png'
-import humaLogo from '../../assets/icons/huma-logo.svg'
 import './style.css'
 
 const institutionalLinks = [
@@ -95,16 +94,16 @@ function Footer() {
       <div className="footer__top">
         <div className="footer__top-inner">
           <div className="footer__brand">
-            <Link to="/" className="footer__logo" aria-label="HUMA">
-              <img src={humaLogo} alt="HUMA — Rotas em Grupo" className="footer__logo-img" />
+            <Link to="/" className="footer__logo" aria-label="Ultra Driver Pará">
+              <img src="/images/ultra-driver-pin-u.png" alt="" className="footer__logo-img" />
+              <span className="footer__logo-copy">
+                <span className="footer__logo-name"><span>ULTRA</span><span>DRIVER</span></span>
+                <span className="footer__logo-region">PARÁ</span>
+              </span>
             </Link>
 
             <p className="footer__description">
-              Conectando pessoas, cidades
-              <br />
-              e oportunidades. Mais mobilidade,
-              <br />
-              mais economia, mais juntos.
+              Mobilidade para conectar pessoas e trajetos no Pará.
             </p>
 
             <div className="footer__socials">
@@ -176,7 +175,7 @@ function Footer() {
       <div className="footer__bottom">
         <div className="footer__bottom-inner">
           <div className="footer__copy">
-            <p>© 2026 HUMA. CNPJ 68.956.874/0001-50.</p>
+            <p>© 2026 Ultra Driver Pará.</p>
             <p>Todos os direitos reservados.</p>
           </div>
 
@@ -194,9 +193,7 @@ function Footer() {
               <Leaf size={24} />
             </span>
             <p>
-              Mobilidade por
-              <br />
-              cidades mais sustentáveis.
+              Mobilidade que conecta o Pará.
             </p>
           </div>
 

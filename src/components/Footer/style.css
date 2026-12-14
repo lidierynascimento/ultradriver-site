@@ -10,13 +10,27 @@
   width: 100%;
   min-height: clamp(400px, 30vw, 470px);
   background-color: var(--color-background);
+  overflow: hidden;
+  background-image: none;
+}
+
+.footer__top::before {
+  content: '';
+  position: absolute;
+  inset: 0;
   background-image: url('../../assets/illustrations/footer-city.png');
   background-repeat: no-repeat;
   background-position: center bottom;
   background-size: 100% auto;
+  filter: hue-rotate(58deg) saturate(1.18);
+  opacity: 0.72;
+  pointer-events: none;
+}
 }
 
 .footer__top-inner {
+  position: relative;
+  z-index: 1;
   width: min(1580px, calc(100% - 90px));
   margin: 0 auto;
   display: grid;
@@ -30,14 +44,45 @@
 }
 
 .footer__logo {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
 }
 
 .footer__logo-img {
   display: block;
-  width: 232px;
-  max-width: 100%;
-  height: auto;
+  width: 62px;
+  height: 62px;
+  flex: 0 0 auto;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 5px 16px rgba(6, 19, 10, 0.12);
+}
+
+.footer__logo-copy {
+  display: grid;
+  gap: 4px;
+  line-height: 1;
+}
+
+.footer__logo-name {
+  display: flex;
+  gap: 6px;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  color: #111811;
+}
+
+.footer__logo-name span + span {
+  color: var(--color-orange);
+}
+
+.footer__logo-region {
+  color: var(--color-muted);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.28em;
 }
 
 .footer__description {
@@ -204,7 +249,8 @@
 }
 
 .footer__bottom {
-  background: linear-gradient(90deg, #7b001c 0%, #8b001f 50%, #720017 100%);
+  background: linear-gradient(100deg, #06130A 0%, #0A1B0D 50%, #06130A 100%);
+  border-top: 1px solid rgba(199, 245, 0, 0.32);
   color: #fff;
 }
 
@@ -310,7 +356,7 @@
   height: 44px;
   margin-right: 24px;
   border-radius: 50%;
-  border: 2px solid #f75b24;
+  border: 2px solid var(--color-lime);
   background: transparent;
   color: #fff;
   transition: background-color 0.2s ease, color 0.2s ease;
@@ -350,6 +396,9 @@
 @media (max-width: 700px) {
   .footer__top {
     min-height: auto;
+  }
+
+  .footer__top::before {
     background-position: 70% bottom;
     background-size: auto 100%;
   }

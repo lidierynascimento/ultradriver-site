@@ -1,13 +1,13 @@
 :root {
-  --color-orange: #F75B24;
-  --color-orange-dark: #E94D1B;
-  --color-burgundy: #7A1F2B;
-  --color-charcoal: #272727;
-  --color-text: #333333;
-  --color-muted: #6F6F6F;
+  --color-orange: #0D7D3B;
+  --color-orange-dark: #075C2D;
+  --color-burgundy: #06130A;\n  --color-lime: #C7F500;
+  --color-charcoal: #111811;
+  --color-text: #29342B;
+  --color-muted: #68736A;
   --color-background: #FFFDF9;
   --color-white: #FFFFFF;
-  --color-border: #EEE9E3;
+  --color-border: #E4EBDD;
 
   --font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
 
