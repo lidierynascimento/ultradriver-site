@@ -95,7 +95,7 @@ function Footer() {
         <div className="footer__top-inner">
           <div className="footer__brand">
             <Link to="/" className="footer__logo" aria-label="Ultra Driver Pará">
-              <img src="/images/ultra-driver-pin-u.png" alt="" className="footer__logo-img" />
+              <span className="footer__logo-img" aria-hidden="true" />
               <span className="footer__logo-copy">
                 <span className="footer__logo-name"><span>ULTRA</span><span>DRIVER</span></span>
                 <span className="footer__logo-region">PARÁ</span>

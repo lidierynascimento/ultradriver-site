@@ -126,7 +126,7 @@ function Header() {
         <nav className="header__inner">
           <Link to="/" className="header__logo" onClick={closeMenu}>
             <span className="header__logo-mark">
-              <img src="/images/ultra-driver-pin-u.png" alt="" />
+              
             </span>
             <span className="header__logo-text">
               <span>ULTRA</span>

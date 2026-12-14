@@ -22,8 +22,8 @@
   background-repeat: no-repeat;
   background-position: center bottom;
   background-size: 100% auto;
-  filter: hue-rotate(58deg) saturate(1.18);
-  opacity: 0.72;
+  filter: hue-rotate(58deg) saturate(1.42) brightness(1.04);
+  opacity: 0.86;
   pointer-events: none;
 }
 
@@ -53,9 +53,13 @@
   width: 62px;
   height: 62px;
   flex: 0 0 auto;
-  object-fit: cover;
   border-radius: 14px;
-  box-shadow: 0 5px 16px rgba(6, 19, 10, 0.12);
+  background-color: #050805;
+  background-image: url('/images/ultra-driver-par-logo.png');
+  background-size: 235% auto;
+  background-position: center 22%;
+  background-repeat: no-repeat;
+  box-shadow: 0 0 0 2px rgba(199, 245, 0, 0.58), 0 0 18px rgba(199, 245, 0, 0.22);
 }
 
 .footer__logo-copy {
