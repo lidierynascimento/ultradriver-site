@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { Leaf, ChevronUp } from 'lucide-react'
 import appStoreIcon from '../../assets/icons/appstore-icon.png'
 import googlePlayIcon from '../../assets/icons/googleplay-icon.png'
+import logoUltraDriver from '../../assets/logo-ultradriver.png'
 import './style.css'
 
 const institutionalLinks = [
@@ -94,12 +95,8 @@ function Footer() {
       <div className="footer__top">
         <div className="footer__top-inner">
           <div className="footer__brand">
-            <Link to="/" className="footer__logo" aria-label="Ultra Driver Pará">
-              <span className="footer__logo-img" aria-hidden="true" />
-              <span className="footer__logo-copy">
-                <span className="footer__logo-name"><span>ULTRA</span><span>DRIVER</span></span>
-                <span className="footer__logo-region">PARÁ</span>
-              </span>
+            <Link to="/" className="footer__logo" aria-label="Ultra Driver">
+              <img src={logoUltraDriver} alt="Ultra Driver" className="footer__logo-img" />
             </Link>
 
             <p className="footer__description">

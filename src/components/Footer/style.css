@@ -50,42 +50,9 @@
 
 .footer__logo-img {
   display: block;
-  width: 62px;
-  height: 62px;
-  flex: 0 0 auto;
-  border-radius: 14px;
-  background-color: #050805;
-  background-image: url('/images/ultra-driver-par-logo.png');
-  background-size: 210% auto;
-  background-position: center 27%;
-  background-repeat: no-repeat;
-  box-shadow: 0 0 0 2px rgba(199, 245, 0, 0.58), 0 0 18px rgba(199, 245, 0, 0.22);
-}
-
-.footer__logo-copy {
-  display: grid;
-  gap: 4px;
-  line-height: 1;
-}
-
-.footer__logo-name {
-  display: flex;
-  gap: 6px;
-  font-size: 22px;
-  font-weight: 800;
-  letter-spacing: -0.045em;
-  color: #111811;
-}
-
-.footer__logo-name span + span {
-  color: var(--color-orange);
-}
-
-.footer__logo-region {
-  color: var(--color-muted);
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: 0.28em;
+  width: min(280px, 100%);
+  height: auto;
+  object-fit: contain;
 }
 
 .footer__description {

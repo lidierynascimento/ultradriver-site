@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { ChevronDown, ChevronUp, Menu, X } from 'lucide-react'
 import { MegaMenuFooter } from './MegaMenuFooter'
+import logoUltraDriver from '../../assets/logo-ultradriver.png'
 import './style.css'
 
 const CLOSE_DELAY_MS = 300
@@ -125,14 +126,7 @@ function Header() {
       >
         <nav className="header__inner">
           <Link to="/" className="header__logo" onClick={closeMenu}>
-            <span className="header__logo-mark">
-              
-            </span>
-            <span className="header__logo-text">
-              <span>ULTRA</span>
-              <span className="header__logo-accent">DRIVER</span>
-              <small className="header__logo-region">PARÁ</small>
-            </span>
+            <span className="header__logo-mark"><img src={logoUltraDriver} alt="Ultra Driver" /></span>
           </Link>
 
           <div className="header__nav" onMouseLeave={clearHover}>
