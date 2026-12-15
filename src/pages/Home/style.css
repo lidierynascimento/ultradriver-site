@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,700&display=swap');
+
 .home-hero {
   position: relative;
   width: 100%;
@@ -33,7 +35,8 @@
   margin: 0;
   display: block;
   white-space: nowrap;
-  font-family: var(--font-family);
+  font-family: 'Exo 2', 'Arial Narrow', sans-serif;
+  font-style: italic;
   font-size: clamp(1.25rem, 4.6vw, 4.8rem);
   font-weight: 700;
   line-height: 1.05;
@@ -49,7 +52,7 @@
 .home-hero__description {
   width: min(650px, 100%);
   margin: 16px auto 0;
-  font: 400 clamp(1rem, 1.2vw, 1.2rem)/1.5 var(--font-family);
+  font: 400 clamp(1rem, 1.2vw, 1.2rem)/1.5 'Poppins', sans-serif;
   color: #414b47;
 }
 
@@ -71,7 +74,7 @@
   align-items: center;
   justify-content: center;
   gap: 9px;
-  font: 600 12px/1.2 var(--font-family);
+  font: 600 12px/1.2 'Poppins', sans-serif;
   color: #25311b;
 }
 
@@ -102,7 +105,7 @@
   border-radius: 999px;
   background: var(--color-lime);
   color: var(--color-charcoal);
-  font: 600 1rem var(--font-family);
+  font: 600 1rem 'Poppins', sans-serif;
   text-decoration: none;
   display: inline-flex;
   align-items: center;

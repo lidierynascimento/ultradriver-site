@@ -80,7 +80,7 @@ function PartnerProfitSection() {
             ganhar em cada trajeto.
           </p>
 
-          <Link to="/parceiros" className="partner-profit__cta">
+          <Link to="/pagina-04" className="partner-profit__cta">
             Saiba mais
             <ArrowRight size={20} aria-hidden="true" />
           </Link>

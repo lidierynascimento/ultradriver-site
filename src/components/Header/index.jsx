@@ -9,24 +9,12 @@ const CLOSE_DELAY_MS = 300
 
 const navItems = [
   { to: '/', label: 'Início' },
-  { to: '/rotas', label: 'Rotas' },
   {
     label: 'Parceiros',
     links: [
       { label: 'Cadastro', to: '/pagina-04' },
       { label: 'Como funciona', to: '/pagina-04' },
       { label: 'Demanda', to: '/grupos' },
-      { label: 'Montar minha rota', to: '/rotas' },
-    ],
-  },
-  {
-    label: 'Passageiros',
-    links: [
-      { label: 'Cadastro', to: '/pagina-04' },
-      { label: 'Categorias', to: '/grupos' },
-      { label: 'Como funciona', to: '/pagina-04' },
-      { label: 'Demanda', to: '/grupos' },
-      { label: 'Montar minha demanda', to: '/rotas' },
     ],
   },
   {
@@ -38,7 +26,6 @@ const navItems = [
         sublinks: [
           { label: 'Segurança na viagem', to: '/suporte/seguranca/viagem' },
           { label: 'Segurança para parceiros', to: '/suporte/seguranca/parceiros' },
-          { label: 'Segurança para passageiros', to: '/suporte/seguranca/passageiros' },
         ],
       },
       { label: 'Fale conosco', to: '/pagina-04' },
@@ -190,6 +177,9 @@ function Header() {
           </div>
 
           <div className="header__actions">
+            <Link to="/pagina-04" className="header__partner-cta" onClick={closeMenu}>
+              Quero ser parceiro
+            </Link>
             <button
               className="header__toggle"
               onClick={() => setMobileOpen((v) => !v)}

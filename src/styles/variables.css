@@ -12,8 +12,7 @@
   --color-white: #FFFFFF;
   --color-border: #E4EBDD;
 
-  --font-family: 'Manrope', 'Segoe UI', system-ui, sans-serif;
-  --font-display: 'Exo 2', 'Arial Narrow', sans-serif;
+  --font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
 
   --shadow-soft: 0 6px 24px rgba(39, 39, 39, 0.06);
   --shadow-card: 0 12px 40px rgba(39, 39, 39, 0.08);

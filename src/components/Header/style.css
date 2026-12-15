@@ -382,3 +382,40 @@ body:has(.home-hero) .header {
   right: 0;
   padding: 16px 24px 0;
 }
+
+
+.header__actions {
+  gap: 10px;
+}
+
+.header__partner-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  padding: 0 18px;
+  border-radius: 999px;
+  background: var(--color-lime);
+  color: var(--color-charcoal);
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background-color .2s ease;
+}
+
+.header__partner-cta:hover {
+  background: var(--color-lime-dark);
+}
+
+.header__partner-cta:focus-visible {
+  outline: 2px solid var(--color-accent-text);
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .header__inner { gap: 6px; padding: 6px 8px; }
+  .header__logo-mark { width: clamp(94px, 29vw, 160px); flex: 0 1 auto; }
+  .header__actions { gap: 4px; }
+  .header__partner-cta { min-height: 32px; padding: 0 8px; font-size: 11px; }
+  .header__toggle { width: 32px; height: 32px; }
+}

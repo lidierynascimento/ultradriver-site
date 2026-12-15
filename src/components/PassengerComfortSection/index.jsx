@@ -17,7 +17,6 @@ import {
   CalendarDays,
   Ellipsis,
 } from 'lucide-react';
-import { Link } from 'react-router-dom';
 import './style.css';
 
 const cards = [
@@ -117,10 +116,10 @@ function PassengerComfortSection() {
             significa perder conforto.
           </p>
 
-          <Link to="/passageiros" className="passenger-comfort__cta">
-            Saiba mais
+          <a href="#categorias" className="passenger-comfort__cta">
+            Conheça as categorias
             <ArrowRight size={20} />
-          </Link>
+          </a>
 
           <div className="passenger-comfort__benefits">
             <span className="passenger-comfort__benefit">

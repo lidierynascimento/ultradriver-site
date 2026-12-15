@@ -26,7 +26,7 @@
 
 .passenger-comfort__title {
   margin: 0;
-  font-family: var(--font-family);
+  font-family: 'Poppins', sans-serif;
   font-size: clamp(36px, 3.4vw, 56px);
   font-weight: 700;
   line-height: 1.02;
@@ -41,7 +41,7 @@
 .passenger-comfort__description {
   margin: 20px 0 0;
   max-width: 560px;
-  font-family: var(--font-family);
+  font-family: 'Poppins', sans-serif;
   font-size: 15px;
   font-weight: 400;
   line-height: 1.55;
@@ -59,7 +59,7 @@
   border-radius: 14px;
   background: var(--color-lime);
   color: var(--color-charcoal);
-  font-family: var(--font-family);
+  font-family: 'Poppins', sans-serif;
   font-size: 16px;
   font-weight: 600;
   cursor: pointer;
@@ -86,7 +86,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-family: var(--font-family);
+  font-family: 'Poppins', sans-serif;
   font-size: 12px;
   font-weight: 500;
   color: #667085;
@@ -133,7 +133,7 @@
 
 .passenger-comfort__card-title {
   margin: 0;
-  font-family: var(--font-family);
+  font-family: 'Poppins', sans-serif;
   font-size: 18px;
   font-weight: 600;
   color: #17171D;
@@ -142,7 +142,7 @@
 
 .passenger-comfort__card-desc {
   margin: 8px 0 0;
-  font-family: var(--font-family);
+  font-family: 'Poppins', sans-serif;
   font-size: 14px;
   font-weight: 400;
   line-height: 1.45;
@@ -171,14 +171,14 @@
 }
 
 .passenger-comfort__tag-label {
-  font-family: var(--font-family);
+  font-family: 'Poppins', sans-serif;
   font-size: 11px;
   font-weight: 500;
   color: #17171D;
 }
 
 .passenger-comfort__tag-sub {
-  font-family: var(--font-family);
+  font-family: 'Poppins', sans-serif;
   font-size: 10px;
   font-weight: 400;
   color: #667085;
