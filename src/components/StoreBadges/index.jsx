@@ -1,5 +1,5 @@
-import appStore from '../../assets/icons/appstore-icon.png';
-import googlePlay from '../../assets/icons/googleplay-icon.png';
+import appStore from '../../assets/icons/appstore-hero-badge.png';
+import googlePlay from '../../assets/icons/googleplay-hero-badge.png';
 import './style.css';
 
 const stores = [
