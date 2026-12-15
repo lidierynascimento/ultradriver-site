@@ -45,7 +45,9 @@
 }
 
 .home-hero__title strong {
-  color: var(--color-accent-text);
+  color: var(--color-lime);
+  -webkit-text-stroke: .8px #465A00;
+  paint-order: stroke fill;
   font-weight: 700;
 }
 
