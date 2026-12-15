@@ -154,7 +154,7 @@
   gap: 8px;
   border: 0;
   border-radius: 999px;
-  font: 700 13px 'Poppins', sans-serif;
+  font: 700 13px var(--font-family);
   cursor: default;
 }
 
@@ -222,7 +222,7 @@
   border-radius: 14px;
   background: var(--color-charcoal);
   color: #fff;
-  font: 700 14px 'Poppins', sans-serif;
+  font: 700 14px var(--font-family);
   cursor: default;
 }
 

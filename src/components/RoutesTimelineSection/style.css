@@ -35,7 +35,7 @@
 .routes-timeline__eyebrow {
   display: inline-flex;
   align-items: center;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-family);
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -48,7 +48,7 @@
 
 .routes-timeline__title {
   margin: 24px 0 0;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-family);
   font-size: clamp(36px, 3.4vw, 54px);
   font-weight: 700;
   line-height: 1.06;
@@ -63,7 +63,7 @@
 .routes-timeline__description {
   margin: 20px 0 0;
   max-width: 620px;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-family);
   font-size: 15px;
   font-weight: 400;
   line-height: 1.6;
@@ -121,7 +121,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-family);
   font-size: 18px;
   font-weight: 600;
   line-height: 1;
@@ -182,7 +182,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-family);
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -194,7 +194,7 @@
 
 .routes-timeline__card-title {
   margin: 20px 0 0;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-family);
   font-size: 20px;
   font-weight: 600;
   line-height: 1.2;
@@ -203,7 +203,7 @@
 
 .routes-timeline__card-desc {
   margin: 10px 0 0;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-family);
   font-size: 14px;
   font-weight: 400;
   line-height: 1.55;
@@ -223,7 +223,7 @@
   display: flex;
   align-items: flex-start;
   gap: 9px;
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-family);
   font-size: 13px;
   font-weight: 400;
   line-height: 1.5;
@@ -344,7 +344,7 @@
 }
 
 .routes-more-strip__title {
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-family);
   font-size: 16px;
   font-weight: 600;
   line-height: 1.2;
@@ -352,7 +352,7 @@
 }
 
 .routes-more-strip__desc {
-  font-family: 'Poppins', sans-serif;
+  font-family: var(--font-family);
   font-size: 13px;
   font-weight: 400;
   line-height: 1.35;
