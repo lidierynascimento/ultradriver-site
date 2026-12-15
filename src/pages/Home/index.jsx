@@ -21,7 +21,7 @@ export default function Home() {
 
         <div className="home-hero__content">
           <h1 className="home-hero__title">
-            Seu destino e{' '}<strong>sua escolha</strong>
+            Seu destino,{' '}<strong>sua escolha</strong>
           </h1>
 
           <p className="home-hero__description">
