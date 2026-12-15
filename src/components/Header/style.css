@@ -374,3 +374,11 @@
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+body:has(.home-hero) .header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 16px 24px 0;
+}
