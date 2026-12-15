@@ -300,3 +300,29 @@
     min-height: 0;
   }
 }
+
+.ride-category {
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+@media (hover: hover) {
+  .ride-category:hover {
+    border-color: #a8c900;
+    box-shadow: 0 0 0 3px rgba(199, 245, 0, .25), 0 12px 30px rgba(17, 24, 17, .1);
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .ride-category:hover {
+    animation: category-pulse 1.3s ease-in-out infinite;
+  }
+
+  @keyframes category-pulse {
+    0%, 100% { box-shadow: 0 0 0 2px rgba(199, 245, 0, .23), 0 12px 30px rgba(17, 24, 17, .08); }
+    50% { box-shadow: 0 0 0 5px rgba(199, 245, 0, .4), 0 14px 32px rgba(113, 147, 0, .2); }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ride-category { transition: none; }
+}
