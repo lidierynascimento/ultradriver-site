@@ -9,6 +9,7 @@ const CLOSE_DELAY_MS = 300
 
 const navItems = [
   { to: '/', label: 'Início' },
+  { to: '/passageiros', label: 'Passageiros' },
   {
     label: 'Parceiros',
     links: [

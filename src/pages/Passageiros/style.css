@@ -1,0 +1,14 @@
+.passageiros-page__intro {
+  padding-top: 64px;
+  padding-bottom: 32px;
+}
+
+.passageiros-page__intro h1 {
+  font: 700 clamp(32px, 4vw, 52px)/1.1 'Poppins', sans-serif;
+  color: var(--color-charcoal);
+}
+
+.passageiros-page__intro p {
+  margin-top: 10px;
+  color: var(--color-muted);
+}

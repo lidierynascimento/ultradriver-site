@@ -1,0 +1,27 @@
+import appStore from '../../assets/icons/appstore-icon.png';
+import googlePlay from '../../assets/icons/googleplay-icon.png';
+import './style.css';
+
+const stores = [
+  { name: 'App Store', image: appStore, url: import.meta.env.VITE_APP_STORE_URL },
+  { name: 'Google Play', image: googlePlay, url: import.meta.env.VITE_GOOGLE_PLAY_URL },
+];
+
+export default function StoreBadges() {
+  return (
+    <div className="store-badges" aria-label="Lojas do aplicativo">
+      {stores.map(({ name, image, url }) => {
+        const badge = <img src={image} alt={name} />;
+        return url && /^https:\/\//i.test(url) ? (
+          <a key={name} className="store-badges__item" href={url} target="_blank" rel="noopener noreferrer">
+            {badge}
+          </a>
+        ) : (
+          <button key={name} className="store-badges__item" type="button" disabled title="Link de download ainda não informado">
+            {badge}
+          </button>
+        );
+      })}
+    </div>
+  );
+}

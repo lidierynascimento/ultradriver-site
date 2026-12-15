@@ -49,7 +49,7 @@ const rideCategories = [
   },
 ];
 
-export default function CategorySelectionSection() {
+export default function CategorySelectionSection({ showDriverCta = true }) {
   return (
     <>
       <section className="ride-categories" id="categorias">
@@ -92,7 +92,7 @@ export default function CategorySelectionSection() {
         </div>
       </section>
 
-      <section className="driver-cta" aria-labelledby="driver-cta-title">
+      {showDriverCta && <section className="driver-cta" aria-labelledby="driver-cta-title">
         <div className="driver-cta__mark" aria-hidden="true"><CarFront size={30} /></div>
         <div className="driver-cta__copy">
           <span>PARA MOTORISTAS</span>
@@ -102,7 +102,7 @@ export default function CategorySelectionSection() {
         <button type="button" className="driver-cta__button">
           Quero dirigir com a Ultra Driver <ArrowRight size={19} aria-hidden="true" />
         </button>
-      </section>
+      </section>}
     </>
   );
 }

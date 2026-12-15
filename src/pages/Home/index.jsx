@@ -3,6 +3,7 @@ import { Armchair, ArrowRight, LayoutGrid, ShieldCheck, Smartphone, Wallet } fro
 import PassengerComfortSection from '../../components/PassengerComfortSection';
 import PartnerProfitSection from '../../components/PartnerProfitSection';
 import CategorySelectionSection from '../../components/CategorySelectionSection';
+import StoreBadges from '../../components/StoreBadges';
 import './style.css';
 
 const benefits = [
@@ -15,7 +16,7 @@ const benefits = [
 
 export default function Home() {
   return (
-    <main className="home">
+    <div className="home">
       <section className="home-hero">
         <div className="home-hero__background" aria-hidden="true" />
 
@@ -40,12 +41,14 @@ export default function Home() {
           <a className="home-hero__cta" href="#categorias">
             Conheça as categorias <ArrowRight size={21} aria-hidden="true" />
           </a>
+
+          <StoreBadges />
         </div>
       </section>
 
       <PassengerComfortSection />
       <PartnerProfitSection />
       <CategorySelectionSection />
-    </main>
+    </div>
   );
 }
