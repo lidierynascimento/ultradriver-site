@@ -18,10 +18,10 @@ const navItems = [
       { label: 'Demanda', to: '/grupos' },
     ],
   },
+  { to: '/onde-estamos', label: 'Onde estamos' },
   {
     label: 'Suporte',
     links: [
-      { label: 'Onde estamos', to: '/pagina-04' },
       {
         label: 'Segurança',
         sublinks: [

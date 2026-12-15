@@ -15,6 +15,7 @@ const institutionalLinks = [
 
 const personalLinks = [
   { label: 'Baixar o app', href: '#' },
+  { label: 'Onde estamos', href: '/onde-estamos' },
   { label: 'Dúvidas frequentes', href: '#' },
   { label: 'Fale conosco', href: '#' },
   { label: 'Termos de uso', href: '#' },
@@ -23,7 +24,7 @@ const personalLinks = [
 const partnerLinks = [
   { label: 'Seja um parceiro', href: '#' },
   { label: 'Vantagens', href: '#' },
-  { label: 'Áreas de atuação', href: '#' },
+  { label: 'Áreas de atuação', href: '/onde-estamos' },
   { label: 'Central de ajuda', href: '#' },
 ]
 
