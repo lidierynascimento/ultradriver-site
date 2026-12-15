@@ -1,4 +1,4 @@
-import { Armchair, ArrowRight, LayoutGrid, ShieldCheck, Smartphone, Wallet } from 'lucide-react';
+import { Armchair, LayoutGrid, ShieldCheck, Smartphone, Wallet } from 'lucide-react';
 
 import PassengerComfortSection from '../../components/PassengerComfortSection';
 import PartnerProfitSection from '../../components/PartnerProfitSection';
@@ -38,9 +38,7 @@ export default function Home() {
             ))}
           </ul>
 
-          <a className="home-hero__cta" href="#categorias">
-            Conheça as categorias <ArrowRight size={21} aria-hidden="true" />
-          </a>
+          <p className="home-hero__store-label">Baixe nas lojas</p>
 
           <StoreBadges />
         </div>
