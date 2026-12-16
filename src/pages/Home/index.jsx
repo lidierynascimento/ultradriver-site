@@ -1,6 +1,6 @@
 import { Armchair, LayoutGrid, ShieldCheck, Smartphone, Wallet } from 'lucide-react';
 
-import PassengerComfortSection from '../../components/PassengerComfortSection';
+import RegionalCareSection from '../../components/RegionalCareSection';
 import PartnerProfitSection from '../../components/PartnerProfitSection';
 import CategorySelectionSection from '../../components/CategorySelectionSection';
 import StoreBadges from '../../components/StoreBadges';
@@ -26,7 +26,7 @@ export default function Home() {
           </h1>
 
           <p className="home-hero__description">
-            Conectamos pessoas a trajetos com opções de mobilidade para cada momento.
+            Quem conhece nossos caminhos entende suas necessidades.
           </p>
 
           <ul className="home-hero__benefits" aria-label="Vantagens da Ultra Driver">
@@ -44,7 +44,7 @@ export default function Home() {
         </div>
       </section>
 
-      <PassengerComfortSection />
+      <RegionalCareSection />
       <PartnerProfitSection />
       <CategorySelectionSection />
     </div>
