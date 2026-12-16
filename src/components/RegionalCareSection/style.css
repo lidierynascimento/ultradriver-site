@@ -15,10 +15,11 @@
   min-height: 185px;
 }
 
-.regional-care__icon {
+.regional-care .regional-care__sign {
   flex-shrink: 0;
-  color: var(--color-accent-text);
-  margin-bottom: 16px;
+  align-self: flex-start;
+  margin: 7px 0 21px 7px;
+  color: #25311b;
 }
 
 .regional-care .passenger-comfort__cta {

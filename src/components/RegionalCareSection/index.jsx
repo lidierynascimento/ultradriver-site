@@ -50,7 +50,9 @@ export default function RegionalCareSection() {
               className={`passenger-comfort__card${accent ? ' passenger-comfort__card--accent' : ''}`}
               key={title}
             >
-              <Icon className="regional-care__icon" size={28} strokeWidth={1.7} aria-hidden="true" />
+              <span className="home-hero__sign regional-care__sign" aria-hidden="true">
+                <Icon />
+              </span>
               <h3 className="passenger-comfort__card-title">{title}</h3>
               <p className="passenger-comfort__card-desc">{description}</p>
             </article>
