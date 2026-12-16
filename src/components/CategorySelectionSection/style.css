@@ -63,7 +63,7 @@
   box-sizing: border-box;
   overflow: hidden;
   border-radius: 16px;
-  background: var(--color-lime);
+  background: #F0F2E8;
 }
 
 .ride-category__image img {
@@ -74,6 +74,10 @@
   min-height: 0;
   object-fit: contain;
   object-position: center;
+}
+
+.ride-category__image img.ride-category__vehicle--delivery {
+  transform: scale(.9);
 }
 
 .ride-category__body {

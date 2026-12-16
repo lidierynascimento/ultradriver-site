@@ -42,6 +42,7 @@ const rideCategories = [
     title: 'Entregas',
     description: 'Envie encomendas e pequenos volumes com praticidade.',
     image: deliveryImage,
+    imageClassName: 'ride-category__vehicle--delivery',
     alt: 'Motocicleta preta com bolsa de entregas e detalhes verde-limão',
   },
 ];
@@ -57,10 +58,10 @@ export default function CategorySelectionSection({ showDriverCta = true }) {
           </div>
 
           <div className="ride-categories__grid">
-            {rideCategories.map(({ title, description, image, alt }) => (
+            {rideCategories.map(({ title, description, image, alt, imageClassName }) => (
               <article className="ride-category" key={title}>
                 <div className="ride-category__image">
-                  <img src={image} alt={alt} loading="lazy" />
+                  <img className={imageClassName} src={image} alt={alt} loading="lazy" />
                 </div>
                 <div className="ride-category__body">
                   <h3>{title}</h3>
