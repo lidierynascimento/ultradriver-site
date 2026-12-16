@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react'
+﻿import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { ChevronDown, ChevronUp, Menu, X } from 'lucide-react'
 import { MegaMenuFooter } from './MegaMenuFooter'
@@ -8,7 +8,7 @@ import './style.css'
 const CLOSE_DELAY_MS = 300
 
 const navItems = [
-  { to: '/', label: 'Início' },
+  { to: '/', label: 'InÃ­cio' },
   { to: '/passageiros', label: 'Passageiros' },
   {
     label: 'Parceiros',
@@ -23,15 +23,15 @@ const navItems = [
     label: 'Suporte',
     links: [
       {
-        label: 'Segurança',
+        label: 'SeguranÃ§a',
         sublinks: [
-          { label: 'Segurança na viagem', to: '/suporte/seguranca/viagem' },
-          { label: 'Segurança para parceiros', to: '/suporte/seguranca/parceiros' },
+          { label: 'SeguranÃ§a na viagem', to: '/suporte/seguranca/viagem' },
+          { label: 'SeguranÃ§a para parceiros', to: '/suporte/seguranca/parceiros' },
         ],
       },
       { label: 'Fale conosco', to: '/pagina-04' },
-      { label: 'Termos de Uso', to: '/pagina-04' },
-      { label: 'Política de Privacidade', to: '/pagina-04' },
+      { label: 'Termos de Uso', to: '/suporte/termos-de-uso' },
+      { label: 'PolÃ­tica de Privacidade', to: '/pagina-04' },
     ],
   },
 ]
