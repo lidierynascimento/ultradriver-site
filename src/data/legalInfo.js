@@ -16,7 +16,7 @@
   contacts: {
     supportEmail: 'suporte@ultradriver.com.br',
     privacyEmail: 'suporte@ultradriver.com.br',
-    supportPhone: '[Telefone/WhatsApp de atendimento — pendente de confirmação]',
+    supportPhone: '(91) 99202-1632',
     supportUrl: '/pagina-04',
     privacyChannel: '[Canal/formulário de atendimento sobre privacidade — pendente de confirmação]',
   },
@@ -44,7 +44,7 @@
   },
   pendingConfirmation: [
     'Endereço completo da pessoa jurídica responsável pela operação.',
-    'Canal oficial de atendimento (telefone/WhatsApp, formulário e horários).',
+    'Confirmação do canal oficial de atendimento, formulário e horários de funcionamento.',
     'Canal específico para solicitações de privacidade/LGPD e identificação do encarregado (DPO), quando aplicável.',
     'Áreas de cobertura, municípios atendidos e centrais regionais ativas.',
     'Categorias e funcionalidades efetivamente habilitadas em cada localidade.',

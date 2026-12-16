@@ -375,6 +375,12 @@
   }
 }
 
+@media (min-width: 1024px) {
+  .header__mega-grid--compact {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 body:has(.home-hero) .header {
   position: fixed;
   top: 0;

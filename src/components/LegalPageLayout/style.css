@@ -166,7 +166,7 @@
 }
 .legal-page__notice-summary::-webkit-details-marker { display: none; }
 .legal-page__notice-summary::after { content: '+'; font-size: 1.1rem; line-height: 1; color: #586f00; }
-.legal-page__notice[open] .legal-page__notice-summary::after { content: '?'; }
+.legal-page__notice[open] .legal-page__notice-summary::after { content: '−'; }
 .legal-page__notice-body { padding: 0 20px 18px; font-size: 14px; line-height: 1.75; }
 .legal-page__notice-body p { margin: 0; }
 .legal-page__notice-body p + p { margin-top: 10px; }
