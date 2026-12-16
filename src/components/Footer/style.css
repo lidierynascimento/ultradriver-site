@@ -1,8 +1,29 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
 .footer {
+  position: relative;
   width: 100%;
+  padding-top: 2px;
   font-family: 'Poppins', sans-serif;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  z-index: 5;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    #C7F500 0%,
+    #A7D000 18%,
+    #6BBB00 38%,
+    #248D2D 56%,
+    #A7D000 78%,
+    #C7F500 100%
+  );
 }
 
 .footer__top {
@@ -10,13 +31,38 @@
   width: 100%;
   min-height: clamp(400px, 30vw, 470px);
   background-color: var(--color-background);
+  overflow: hidden;
+  background-image: none;
+}
+
+.footer__top::before {
+  content: '';
+  position: absolute;
+  inset: 0;
   background-image: url('../../assets/illustrations/footer-city.png');
   background-repeat: no-repeat;
   background-position: center bottom;
   background-size: 100% auto;
+  filter: hue-rotate(58deg) saturate(1.42) brightness(1.04) drop-shadow(1px 0 0 rgba(0, 0, 0, 0.30)) drop-shadow(-1px 0 0 rgba(0, 0, 0, 0.30)) drop-shadow(0 1px 0 rgba(0, 0, 0, 0.30)) drop-shadow(0 -1px 0 rgba(0, 0, 0, 0.30)) drop-shadow(0 0 1px rgba(199, 245, 0, 0.62)) drop-shadow(0 2px 3px rgba(74, 133, 0, 0.28));
+  opacity: 0.86;
+  pointer-events: none;
+}
+
+.footer__top::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 46%;
+  height: 100%;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 78% 58%, rgba(199, 245, 0, 0.16), transparent 68%);
+  z-index: 0;
 }
 
 .footer__top-inner {
+  position: relative;
+  z-index: 1;
   width: min(1580px, calc(100% - 90px));
   margin: 0 auto;
   display: grid;
@@ -30,14 +76,16 @@
 }
 
 .footer__logo {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
 }
 
 .footer__logo-img {
   display: block;
-  width: 232px;
-  max-width: 100%;
+  width: min(220px, 100%);
   height: auto;
+  object-fit: contain;
 }
 
 .footer__description {
@@ -89,12 +137,12 @@
 }
 
 .footer__social:hover {
-  color: var(--color-orange);
+  color: var(--color-accent-text);
   background: #fff;
 }
 
 .footer__social-whatsapp:hover svg {
-  color: var(--color-orange);
+  color: var(--color-accent-text);
 }
 
 .footer__column h3 {
@@ -125,7 +173,7 @@
 }
 
 .footer__column li a:hover {
-  color: #f75b24;
+  color: var(--color-accent-text);
 }
 
 .footer__download {
@@ -204,7 +252,8 @@
 }
 
 .footer__bottom {
-  background: linear-gradient(90deg, #7b001c 0%, #8b001f 50%, #720017 100%);
+  background: linear-gradient(100deg, #06130A 0%, #0A1B0D 50%, #06130A 100%);
+  border-top: 1px solid rgba(199, 245, 0, 0.32);
   color: #fff;
 }
 
@@ -310,7 +359,7 @@
   height: 44px;
   margin-right: 24px;
   border-radius: 50%;
-  border: 2px solid #f75b24;
+  border: 2px solid var(--color-lime);
   background: transparent;
   color: #fff;
   transition: background-color 0.2s ease, color 0.2s ease;
@@ -321,9 +370,9 @@
   height: 16px;
 }
 
-.footer__top-btn:hover {
-  background: var(--color-orange);
-  color: #fff;
+ .footer__top-btn:hover {
+  background: var(--color-lime);
+  color: var(--color-charcoal);
 }
 
 @media (max-width: 1100px) {
@@ -350,6 +399,9 @@
 @media (max-width: 700px) {
   .footer__top {
     min-height: auto;
+  }
+
+  .footer__top::before {
     background-position: 70% bottom;
     background-size: auto 100%;
   }

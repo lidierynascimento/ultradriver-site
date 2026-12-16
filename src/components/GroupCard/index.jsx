@@ -1,5 +1,4 @@
 import { Users, Clock, MapPin } from 'lucide-react'
-import Button from '../Button'
 import './style.css'
 
 function GroupCard({ image, name, route, people, schedule }) {
@@ -24,7 +23,6 @@ function GroupCard({ image, name, route, people, schedule }) {
             {schedule}
           </span>
         </div>
-        <Button as="a" href="/rotas" className="group-card__btn" variant="primary">Ver grupo</Button>
       </div>
     </article>
   )

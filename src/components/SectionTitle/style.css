@@ -21,8 +21,8 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--color-orange);
-  background: rgba(247, 91, 36, 0.1);
+  color: var(--color-accent-text);
+  background: rgba(199, 245, 0, 0.1);
   padding: 6px 16px;
   border-radius: 999px;
 }

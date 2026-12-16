@@ -1,6 +1,6 @@
 .groups-section {
-  --groups-orange: #ff4d16;
-  --groups-orange-dark: #e44312;
+  --groups-orange: var(--color-accent-text);
+  --groups-orange-dark: var(--color-lime-dark);
   --groups-ink: #17171d;
   --groups-muted: #747e91;
   --groups-soft: #718096;
@@ -210,7 +210,7 @@
 }
 
 .groups-section__cover--plaza .groups-section__cover-placeholder {
-  background: linear-gradient(135deg, #22c55e, #15803d);
+  background: linear-gradient(135deg, #C7F500, #A7D000);
 }
 
 .groups-section__cover--events .groups-section__cover-placeholder {
@@ -239,14 +239,14 @@
   height: 16px;
   display: grid;
   place-items: center;
-  background: var(--groups-orange);
+  background: var(--color-lime)
   border-radius: 50%;
 }
 
 .groups-section__members-icon svg {
   width: 10px;
   height: 10px;
-  color: #fff;
+  color: var(--color-charcoal);
   stroke-width: 2.5;
 }
 
@@ -325,9 +325,9 @@
 }
 
 .groups-section__cta:hover {
-  background: var(--groups-orange-dark);
+  background: var(--color-lime-dark)
   transform: translateY(-1px);
-  box-shadow: 0 6px 14px rgba(255, 77, 22, 0.28);
+  box-shadow: 0 6px 14px rgba(199, 245, 0, 0.28);
 }
 
 .groups-section__cta:hover svg {

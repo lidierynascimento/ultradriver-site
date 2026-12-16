@@ -1,68 +1,50 @@
-import {
-  GraduationCap,
-  BriefcaseBusiness,
-  Dumbbell,
-  Church,
-  ShoppingBag,
-  TreePalm,
-  Trees,
-  Ticket,
-  ArrowRight,
-} from 'lucide-react';
+import { Armchair, LayoutGrid, ShieldCheck, Smartphone, Wallet } from 'lucide-react';
 
-import PassengerComfortSection from '../../components/PassengerComfortSection';
-import PartnerProfitSection from '../../components/PartnerProfitSection';
+import RegionalCareSection from '../../components/RegionalCareSection';
+import CategorySelectionSection from '../../components/CategorySelectionSection';
+import StoreBadges from '../../components/StoreBadges';
 import './style.css';
 
-const categories = [
-  { label: 'Estudos', icon: GraduationCap },
-  { label: 'Trabalho', icon: BriefcaseBusiness },
-  { label: 'Academia', icon: Dumbbell },
-  { label: 'Igreja', icon: Church },
-  { label: 'Shopping', icon: ShoppingBag },
-  { label: 'Praia', icon: TreePalm },
-  { label: 'Praças', icon: Trees },
-  { label: 'Eventos', icon: Ticket },
+const benefits = [
+  { label: 'Segurança', icon: ShieldCheck },
+  { label: 'Economia', icon: Wallet },
+  { label: 'Conforto', icon: Armchair },
+  { label: 'Categorias', icon: LayoutGrid },
+  { label: 'Praticidade', icon: Smartphone },
 ];
 
 export default function Home() {
   return (
-    <main className="home">
+    <div className="home">
       <section className="home-hero">
         <div className="home-hero__background" aria-hidden="true" />
 
         <div className="home-hero__content">
           <h1 className="home-hero__title">
-            <span>Sua rota em grupo</span>
-            <strong>torna a cidade mais próxima.</strong>
+            Seu destino,{' '}<strong>sua escolha</strong>
           </h1>
 
           <p className="home-hero__description">
-            Conectamos pessoas que vão para os mesmos lugares, com rotas
-            seguras, econômicas e mais sustentáveis.
+            Quem conhece nossos caminhos entende suas necessidades.
           </p>
 
-          <div className="home-hero__categories">
-            {categories.map(({ label, icon: Icon }) => (
-              <div className="home-hero__category" key={label}>
-                <Icon aria-hidden="true" />
+          <ul className="home-hero__benefits" aria-label="Vantagens da Ultra Driver">
+            {benefits.map(({ label, icon: Icon }) => (
+              <li className="home-hero__benefit" key={label}>
+                <span className="home-hero__sign" aria-hidden="true"><Icon /></span>
                 <span>{label}</span>
-              </div>
+              </li>
             ))}
-          </div>
+          </ul>
 
-          <div className="home-hero__cta-wrapper">
-            <button type="button" className="home-hero__cta">
-              Participe da fase teste
-              <ArrowRight size={21} />
-            </button>
-          </div>
+          <p className="home-hero__store-label">Baixe nas lojas</p>
+
+          <StoreBadges />
         </div>
       </section>
 
-      <PassengerComfortSection />
-
-      <PartnerProfitSection />
-    </main>
+      <RegionalCareSection />
+      <CategorySelectionSection />
+    </div>
   );
 }

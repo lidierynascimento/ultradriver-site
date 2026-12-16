@@ -1,48 +1,37 @@
-import { useCallback, useEffect, useRef, useState } from 'react'
+﻿import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { ChevronDown, ChevronUp, Menu, X } from 'lucide-react'
 import { MegaMenuFooter } from './MegaMenuFooter'
+import logoUltraDriver from '../../assets/logo-ultradriver.png'
 import './style.css'
 
 const CLOSE_DELAY_MS = 300
 
 const navItems = [
-  { to: '/', label: 'Início' },
-  { to: '/rotas', label: 'Rotas' },
+  { to: '/', label: 'InÃ­cio' },
+  { to: '/passageiros', label: 'Passageiros' },
   {
     label: 'Parceiros',
     links: [
       { label: 'Cadastro', to: '/pagina-04' },
       { label: 'Como funciona', to: '/pagina-04' },
       { label: 'Demanda', to: '/grupos' },
-      { label: 'Montar minha rota', to: '/rotas' },
     ],
   },
-  {
-    label: 'Passageiros',
-    links: [
-      { label: 'Cadastro', to: '/pagina-04' },
-      { label: 'Categorias', to: '/grupos' },
-      { label: 'Como funciona', to: '/pagina-04' },
-      { label: 'Demanda', to: '/grupos' },
-      { label: 'Montar minha demanda', to: '/rotas' },
-    ],
-  },
+  { to: '/onde-estamos', label: 'Onde estamos' },
   {
     label: 'Suporte',
     links: [
-      { label: 'Onde estamos', to: '/pagina-04' },
       {
-        label: 'Segurança',
+        label: 'SeguranÃ§a',
         sublinks: [
-          { label: 'Segurança na viagem', to: '/suporte/seguranca/viagem' },
-          { label: 'Segurança para parceiros', to: '/suporte/seguranca/parceiros' },
-          { label: 'Segurança para passageiros', to: '/suporte/seguranca/passageiros' },
+          { label: 'SeguranÃ§a na viagem', to: '/suporte/seguranca/viagem' },
+          { label: 'SeguranÃ§a para parceiros', to: '/suporte/seguranca/parceiros' },
         ],
       },
       { label: 'Fale conosco', to: '/pagina-04' },
-      { label: 'Termos de Uso', to: '/pagina-04' },
-      { label: 'Política de Privacidade', to: '/pagina-04' },
+      { label: 'Termos de Uso', to: '/suporte/termos-de-uso' },
+      { label: 'PolÃ­tica de Privacidade', to: '/pagina-04' },
     ],
   },
 ]
@@ -125,15 +114,7 @@ function Header() {
       >
         <nav className="header__inner">
           <Link to="/" className="header__logo" onClick={closeMenu}>
-            <span className="header__logo-mark">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <circle cx="12" cy="12" r="11" fill="#F75B24" />
-                <path d="M7 15c2-4 4-6 5-6s3 2 5 6" stroke="#fff" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-                <circle cx="7.5" cy="16" r="1.3" fill="#fff" />
-                <circle cx="16.5" cy="16" r="1.3" fill="#fff" />
-              </svg>
-            </span>
-            <span className="header__logo-text">mobili<span className="header__logo-accent">d</span>ade</span>
+            <span className="header__logo-mark"><img src={logoUltraDriver} alt="Ultra Driver" /></span>
           </Link>
 
           <div className="header__nav" onMouseLeave={clearHover}>
@@ -197,6 +178,9 @@ function Header() {
           </div>
 
           <div className="header__actions">
+            <Link to="/pagina-04" className="header__partner-cta" onClick={closeMenu}>
+              Quero ser parceiro
+            </Link>
             <button
               className="header__toggle"
               onClick={() => setMobileOpen((v) => !v)}

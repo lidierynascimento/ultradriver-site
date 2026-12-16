@@ -33,7 +33,7 @@
   padding: 8px 16px;
   border-radius: 999px;
   background: var(--color-white);
-  color: var(--color-orange);
+  color: var(--color-accent-text);
   font-weight: 800;
   font-size: 16px;
   box-shadow: var(--shadow-soft);
@@ -63,7 +63,7 @@
 }
 
 .route-card__place--dest {
-  color: var(--color-orange);
+  color: var(--color-accent-text);
 }
 
 .route-card__arrow {

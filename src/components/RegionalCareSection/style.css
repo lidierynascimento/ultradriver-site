@@ -1,0 +1,50 @@
+.regional-care {
+  min-height: 0;
+  padding: clamp(64px, 7vw, 104px) 0;
+}
+
+.regional-care .passenger-comfort__inner {
+  grid-template-columns: 0.95fr 1.2fr;
+}
+
+.regional-care .passenger-comfort__grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.regional-care .passenger-comfort__card {
+  min-height: 185px;
+}
+
+.regional-care .regional-care__sign {
+  flex-shrink: 0;
+  align-self: flex-start;
+  margin: 7px 0 21px 7px;
+  color: #25311b;
+}
+
+.regional-care .passenger-comfort__cta {
+  min-height: 54px;
+  height: auto;
+  padding: 14px 24px;
+  text-align: center;
+}
+
+.regional-care .passenger-comfort__cta svg {
+  flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+  .regional-care .passenger-comfort__inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .regional-care .passenger-comfort__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .regional-care .passenger-comfort__card {
+    min-height: 0;
+  }
+}

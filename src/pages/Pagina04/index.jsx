@@ -38,7 +38,6 @@ function Pagina04() {
           <h3 className="pagina04__cta-title">Pronto para começar?</h3>
           <p className="pagina04__cta-desc">Crie seu perfil e encontre sua primeira rota ainda hoje.</p>
           <div className="pagina04__cta-actions">
-            <Button as="a" href="/rotas" variant="primary">Explorar rotas</Button>
             <Button as="a" href="/grupos" variant="secondary">Ver grupos</Button>
           </div>
         </div>

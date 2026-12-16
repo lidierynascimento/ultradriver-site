@@ -100,7 +100,7 @@ const cards = [
   },
 ];
 
-function PassengerComfortSection() {
+function PassengerComfortSection({ standalone = false }) {
   return (
     <section className="passenger-comfort">
       <div className="passenger-comfort__inner">
@@ -117,10 +117,15 @@ function PassengerComfortSection() {
             significa perder conforto.
           </p>
 
-          <Link to="/passageiros" className="passenger-comfort__cta">
-            Saiba mais
-            <ArrowRight size={20} />
-          </Link>
+          {standalone ? (
+            <a href="#categorias" className="passenger-comfort__cta">
+              Conheça as categorias <ArrowRight size={20} aria-hidden="true" />
+            </a>
+          ) : (
+            <Link to="/passageiros" className="passenger-comfort__cta">
+              Saiba mais <ArrowRight size={20} aria-hidden="true" />
+            </Link>
+          )}
 
           <div className="passenger-comfort__benefits">
             <span className="passenger-comfort__benefit">

@@ -1,30 +1,30 @@
-import { Link } from 'react-router-dom'
+﻿import { Link } from 'react-router-dom'
 import { Leaf, ChevronUp } from 'lucide-react'
 import appStoreIcon from '../../assets/icons/appstore-icon.png'
 import googlePlayIcon from '../../assets/icons/googleplay-icon.png'
-import humaLogo from '../../assets/icons/huma-logo.svg'
+import logoUltraDriver from '../../assets/logo-ultradriver.png'
 import './style.css'
 
 const institutionalLinks = [
   { label: 'Quem somos', href: '#' },
   { label: 'Como funciona', href: '#' },
-  { label: 'Segurança', href: '#' },
+  { label: 'SeguranÃ§a', href: '#' },
   { label: 'Blog', href: '#' },
   { label: 'Carreiras', href: '#' },
 ]
 
 const personalLinks = [
   { label: 'Baixar o app', href: '#' },
-  { label: 'Rotas', href: '#' },
-  { label: 'Dúvidas frequentes', href: '#' },
+  { label: 'Onde estamos', href: '/onde-estamos' },
+  { label: 'DÃºvidas frequentes', href: '#' },
   { label: 'Fale conosco', href: '#' },
-  { label: 'Termos de uso', href: '#' },
+  { label: 'Termos de uso', href: '/suporte/termos-de-uso' },
 ]
 
 const partnerLinks = [
   { label: 'Seja um parceiro', href: '#' },
   { label: 'Vantagens', href: '#' },
-  { label: 'Áreas de atuação', href: '#' },
+  { label: 'Ãreas de atuaÃ§Ã£o', href: '/onde-estamos' },
   { label: 'Central de ajuda', href: '#' },
 ]
 
@@ -87,7 +87,7 @@ const socials = [
   },
 ]
 
-const legalLinks = ['Política de Privacidade', 'Termos de Uso', 'Cookies']
+const legalLinks = ['PolÃ­tica de Privacidade', 'Termos de Uso', 'Cookies']
 
 function Footer() {
   return (
@@ -95,16 +95,12 @@ function Footer() {
       <div className="footer__top">
         <div className="footer__top-inner">
           <div className="footer__brand">
-            <Link to="/" className="footer__logo" aria-label="HUMA">
-              <img src={humaLogo} alt="HUMA — Rotas em Grupo" className="footer__logo-img" />
+            <Link to="/" className="footer__logo" aria-label="Ultra Driver">
+              <img src={logoUltraDriver} alt="Ultra Driver" className="footer__logo-img" />
             </Link>
 
             <p className="footer__description">
-              Conectando pessoas, cidades
-              <br />
-              e oportunidades. Mais mobilidade,
-              <br />
-              mais economia, mais juntos.
+              Mobilidade para conectar pessoas e trajetos no ParÃ¡.
             </p>
 
             <div className="footer__socials">
@@ -126,18 +122,18 @@ function Footer() {
             <ul>
               {institutionalLinks.map((l) => (
                 <li key={l.label}>
-                  <a href={l.href}>{l.label}</a>
+                  {l.href.startsWith('/') ? <Link to={l.href}>{l.label}</Link> : <a href={l.href}>{l.label}</a>}
                 </li>
               ))}
             </ul>
           </div>
 
           <div className="footer__column">
-            <h3>Para você</h3>
+            <h3>Para vocÃª</h3>
             <ul>
               {personalLinks.map((l) => (
                 <li key={l.label}>
-                  <a href={l.href}>{l.label}</a>
+                  {l.href.startsWith('/') ? <Link to={l.href}>{l.label}</Link> : <a href={l.href}>{l.label}</a>}
                 </li>
               ))}
             </ul>
@@ -148,7 +144,7 @@ function Footer() {
             <ul>
               {partnerLinks.map((l) => (
                 <li key={l.label}>
-                  <a href={l.href}>{l.label}</a>
+                  {l.href.startsWith('/') ? <Link to={l.href}>{l.label}</Link> : <a href={l.href}>{l.label}</a>}
                 </li>
               ))}
             </ul>
@@ -157,16 +153,16 @@ function Footer() {
           <div className="footer__column footer__download">
             <h3>Baixe o app</h3>
             <p className="footer__download-text">
-              Sua próxima rota
+              Sua prÃ³xima rota
               <br />
-              tá aqui.
+              tÃ¡ aqui.
             </p>
             <div className="footer__stores">
               <a href="#" className="footer__store-link footer__store-link--apple">
-                <img src={appStoreIcon} alt="Disponível na App Store" />
+                <img src={appStoreIcon} alt="DisponÃ­vel na App Store" />
               </a>
               <a href="#" className="footer__store-link footer__store-link--google">
-                <img src={googlePlayIcon} alt="Disponível no Google Play" />
+                <img src={googlePlayIcon} alt="DisponÃ­vel no Google Play" />
               </a>
             </div>
           </div>
@@ -176,7 +172,7 @@ function Footer() {
       <div className="footer__bottom">
         <div className="footer__bottom-inner">
           <div className="footer__copy">
-            <p>© 2026 HUMA. CNPJ 68.956.874/0001-50.</p>
+            <p>Â© 2026 Ultra Driver ParÃ¡.</p>
             <p>Todos os direitos reservados.</p>
           </div>
 
@@ -194,9 +190,7 @@ function Footer() {
               <Leaf size={24} />
             </span>
             <p>
-              Mobilidade por
-              <br />
-              cidades mais sustentáveis.
+              Mobilidade que conecta o ParÃ¡.
             </p>
           </div>
 
@@ -215,3 +209,4 @@ function Footer() {
 }
 
 export default Footer
+
