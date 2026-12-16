@@ -8,7 +8,7 @@ import './style.css'
 const CLOSE_DELAY_MS = 300
 
 const navItems = [
-  { to: '/', label: 'InÃ­cio' },
+  { to: '/', label: 'Início' },
   { to: '/passageiros', label: 'Passageiros' },
   {
     label: 'Parceiros',
@@ -23,15 +23,14 @@ const navItems = [
     label: 'Suporte',
     links: [
       {
-        label: 'SeguranÃ§a',
+        label: 'Segurança',
         sublinks: [
-          { label: 'SeguranÃ§a na viagem', to: '/suporte/seguranca/viagem' },
-          { label: 'SeguranÃ§a para parceiros', to: '/suporte/seguranca/parceiros' },
+          { label: 'Segurança na viagem', to: '/suporte/seguranca/viagem' },
+          { label: 'Segurança para parceiros', to: '/suporte/seguranca/parceiros' },
         ],
       },
-      { label: 'Fale conosco', to: '/pagina-04' },
+      { label: 'Política de Privacidade', to: '/suporte/politica-de-privacidade' },
       { label: 'Termos de Uso', to: '/suporte/termos-de-uso' },
-      { label: 'PolÃ­tica de Privacidade', to: '/pagina-04' },
     ],
   },
 ]

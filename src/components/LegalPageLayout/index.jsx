@@ -75,7 +75,7 @@ export default function LegalPageLayout({ eyebrow, title, description, meta, sec
           <article className="legal-page__content">
             {notice ? (
               <details className="legal-page__notice">
-                <summary className="legal-page__notice-summary">Itens pendentes de valida??o</summary>
+                <summary className="legal-page__notice-summary">Itens pendentes de validação</summary>
                 <div className="legal-page__notice-body">{notice}</div>
               </details>
             ) : null}
@@ -88,10 +88,6 @@ export default function LegalPageLayout({ eyebrow, title, description, meta, sec
                 <div className="legal-page__section-body">{section.content}</div>
               </section>
             ))}
-            <p className="legal-page__footer-note">
-              Este documento é informativo e não substitui orientação jurídica profissional. Recomenda-se validação jurídica e
-              operacional antes de sua publicação definitiva.
-            </p>
           </article>
         </div>
       </div>

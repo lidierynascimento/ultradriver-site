@@ -8,7 +8,7 @@ import './style.css'
 const institutionalLinks = [
   { label: 'Quem somos', href: '#' },
   { label: 'Como funciona', href: '#' },
-  { label: 'SeguranÃ§a', href: '#' },
+  { label: 'Segurança', href: '#' },
   { label: 'Blog', href: '#' },
   { label: 'Carreiras', href: '#' },
 ]
@@ -16,7 +16,7 @@ const institutionalLinks = [
 const personalLinks = [
   { label: 'Baixar o app', href: '#' },
   { label: 'Onde estamos', href: '/onde-estamos' },
-  { label: 'DÃºvidas frequentes', href: '#' },
+  { label: 'Dúvidas frequentes', href: '#' },
   { label: 'Fale conosco', href: '#' },
   { label: 'Termos de uso', href: '/suporte/termos-de-uso' },
 ]
@@ -24,7 +24,7 @@ const personalLinks = [
 const partnerLinks = [
   { label: 'Seja um parceiro', href: '#' },
   { label: 'Vantagens', href: '#' },
-  { label: 'Ãreas de atuaÃ§Ã£o', href: '/onde-estamos' },
+  { label: 'Áreas de atuação', href: '/onde-estamos' },
   { label: 'Central de ajuda', href: '#' },
 ]
 
@@ -87,7 +87,7 @@ const socials = [
   },
 ]
 
-const legalLinks = ['PolÃ­tica de Privacidade', 'Termos de Uso', 'Cookies']
+const legalLinks = ['Política de Privacidade', 'Termos de Uso', 'Cookies']
 
 function Footer() {
   return (
@@ -100,7 +100,7 @@ function Footer() {
             </Link>
 
             <p className="footer__description">
-              Mobilidade para conectar pessoas e trajetos no ParÃ¡.
+              Mobilidade para conectar pessoas e trajetos no Pará.
             </p>
 
             <div className="footer__socials">
@@ -129,7 +129,7 @@ function Footer() {
           </div>
 
           <div className="footer__column">
-            <h3>Para vocÃª</h3>
+            <h3>Para você</h3>
             <ul>
               {personalLinks.map((l) => (
                 <li key={l.label}>
@@ -153,16 +153,16 @@ function Footer() {
           <div className="footer__column footer__download">
             <h3>Baixe o app</h3>
             <p className="footer__download-text">
-              Sua prÃ³xima rota
+              Sua próxima rota
               <br />
-              tÃ¡ aqui.
+              tá aqui.
             </p>
             <div className="footer__stores">
               <a href="#" className="footer__store-link footer__store-link--apple">
-                <img src={appStoreIcon} alt="DisponÃ­vel na App Store" />
+                <img src={appStoreIcon} alt="Disponível na App Store" />
               </a>
               <a href="#" className="footer__store-link footer__store-link--google">
-                <img src={googlePlayIcon} alt="DisponÃ­vel no Google Play" />
+                <img src={googlePlayIcon} alt="Disponível no Google Play" />
               </a>
             </div>
           </div>
@@ -172,7 +172,7 @@ function Footer() {
       <div className="footer__bottom">
         <div className="footer__bottom-inner">
           <div className="footer__copy">
-            <p>Â© 2026 Ultra Driver ParÃ¡.</p>
+            <p>© 2026 Ultra Driver Pará.</p>
             <p>Todos os direitos reservados.</p>
           </div>
 
@@ -190,7 +190,7 @@ function Footer() {
               <Leaf size={24} />
             </span>
             <p>
-              Mobilidade que conecta o ParÃ¡.
+              Mobilidade que conecta o Pará.
             </p>
           </div>
 
