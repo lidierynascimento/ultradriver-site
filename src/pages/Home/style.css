@@ -21,14 +21,6 @@
   background-repeat: no-repeat;
 }
 
-.home-hero__background::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: radial-gradient(ellipse 46% 40% at 50% 44%, rgba(231, 242, 250, .76) 0%, rgba(231, 242, 250, .42) 58%, transparent 100%);
-}
-
 .home-hero__content {
   position: relative;
   z-index: 1;
@@ -57,7 +49,7 @@
 
 .home-hero__title strong {
   color: var(--color-lime);
-  -webkit-text-stroke: clamp(1.5px, .15vw, 2.2px) #111;
+  -webkit-text-stroke: clamp(2px, .24vw, 3.6px) #111;
   paint-order: stroke fill;
   font-weight: 700;
 }
@@ -126,10 +118,6 @@
   .home-hero__background {
     background-size: 100% 100%, auto 58%;
     background-position: center, right bottom;
-  }
-
-  .home-hero__background::after {
-    background: radial-gradient(ellipse 85% 44% at 50% 38%, rgba(231, 242, 250, .7), transparent 100%);
   }
 
   .home-hero__content {
