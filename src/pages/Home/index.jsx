@@ -1,7 +1,6 @@
 import { Armchair, LayoutGrid, ShieldCheck, Smartphone, Wallet } from 'lucide-react';
 
 import RegionalCareSection from '../../components/RegionalCareSection';
-import PartnerProfitSection from '../../components/PartnerProfitSection';
 import CategorySelectionSection from '../../components/CategorySelectionSection';
 import StoreBadges from '../../components/StoreBadges';
 import './style.css';
@@ -45,7 +44,6 @@ export default function Home() {
       </section>
 
       <RegionalCareSection />
-      <PartnerProfitSection />
       <CategorySelectionSection />
     </div>
   );
