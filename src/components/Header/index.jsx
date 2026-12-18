@@ -21,7 +21,6 @@ const navItems = [
   {
     label: 'Suporte',
     links: [
-      { label: 'Perguntas frequentes', to: '/suporte/perguntas-frequentes' },
       { label: 'Política de Privacidade', to: '/suporte/politica-de-privacidade' },
       { label: 'Termos de Uso', to: '/suporte/termos-de-uso' },
     ],
