@@ -7,6 +7,7 @@ import OndeEstamos from './pages/OndeEstamos'
 import Pagina04 from './pages/Pagina04'
 import TermosDeUso from './pages/TermosDeUso'
 import PoliticaDePrivacidade from './pages/PoliticaDePrivacidade'
+import PerguntasFrequentes from './pages/PerguntasFrequentes'
 import PartnerRegistration from './pages/PartnerRegistration'
 
 function SiteRoutes() {
@@ -24,6 +25,7 @@ function SiteRoutes() {
           <Route path="/passageiros" element={<Passageiros />} />
           <Route path="/suporte/termos-de-uso" element={<TermosDeUso />} />
           <Route path="/suporte/politica-de-privacidade" element={<PoliticaDePrivacidade />} />
+          <Route path="/suporte/perguntas-frequentes" element={<PerguntasFrequentes />} />
           <Route path="/pagina-04" element={<Pagina04 />} />
           <Route path="/parceiros/cadastro" element={<Home />} />
         </Routes>

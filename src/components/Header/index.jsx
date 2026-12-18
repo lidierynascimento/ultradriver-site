@@ -21,12 +21,7 @@ const navItems = [
   {
     label: 'Suporte',
     links: [
-      {
-        label: 'Segurança',
-        sublinks: [
-          { label: 'Segurança na viagem', to: '/suporte/seguranca/viagem' },
-        ],
-      },
+      { label: 'Perguntas frequentes', to: '/suporte/perguntas-frequentes' },
       { label: 'Política de Privacidade', to: '/suporte/politica-de-privacidade' },
       { label: 'Termos de Uso', to: '/suporte/termos-de-uso' },
     ],

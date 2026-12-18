@@ -1,0 +1,16 @@
+.driver-faq { padding: clamp(48px, 6vw, 88px) 20px 80px; background: var(--color-background, #f8f7f3); color: #171b17; }
+.driver-faq__inner { width: min(960px, 100%); margin: auto; }
+.driver-faq header { margin-bottom: 32px; }
+.driver-faq__eyebrow { display: inline-flex; align-items: center; gap: 8px; color: #526c19; font-weight: 700; }
+.driver-faq h1 { font: 800 clamp(2.1rem, 4.8vw, 3.8rem)/1.12 'Poppins', sans-serif; letter-spacing: -.05em; margin: 12px 0; }
+.driver-faq header p, .driver-faq details p { color: #50564c; line-height: 1.65; }
+.driver-faq__list { display: grid; gap: 12px; }
+.driver-faq details { border: 1px solid #dce0d6; border-radius: 18px; background: #fff; }
+.driver-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 24px; font-weight: 700; cursor: pointer; list-style: none; }
+.driver-faq summary::-webkit-details-marker { display: none; }
+.driver-faq summary svg { flex-shrink: 0; transition: transform .2s ease; }
+.driver-faq details[open] summary svg { transform: rotate(180deg); }
+.driver-faq summary:focus-visible { outline: 2px solid #648300; outline-offset: -4px; border-radius: 18px; }
+.driver-faq details p { margin: 0; padding: 0 24px 22px; max-width: 850px; }
+@media (max-width: 600px) { .driver-faq summary { padding: 16px; } .driver-faq details p { padding: 0 16px 18px; } }
+@media (prefers-reduced-motion: reduce) { .driver-faq summary svg { transition: none; } }

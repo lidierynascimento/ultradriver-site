@@ -16,7 +16,7 @@ const institutionalLinks = [
 const personalLinks = [
   { label: 'Baixar o app', href: '#' },
   { label: 'Onde estamos', href: '/onde-estamos' },
-  { label: 'Dúvidas frequentes', href: '#' },
+  { label: 'Dúvidas frequentes', href: '/suporte/perguntas-frequentes' },
   { label: 'Fale conosco', href: '#' },
   { label: 'Termos de uso', href: '/suporte/termos-de-uso' },
 ]
