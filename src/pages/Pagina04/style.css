@@ -75,6 +75,13 @@
   .partner-guide__card:hover { transform: none; }
 }
 
-.partner-guide__scene { grid-column: 3; grid-row: 1; width: min(250px, 70%); justify-self: center; opacity: .83; }
-.partner-guide__step:nth-child(even) .partner-guide__scene { grid-column: 1; }
-@media (max-width: 720px) { .partner-guide__scene { display: none; } }
+
+.partner-guide__categories { margin-top: 10px !important; padding-top: 10px; border-top: 1px solid #e1ebc7; }
+
+.partner-guide__profiles { width: min(980px, 100%); margin: 56px auto 0; }
+.partner-guide__profiles h2 { text-align: center; font-size: clamp(1.5rem, 3vw, 2.2rem); }
+.partner-guide__profiles-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 20px; }
+.partner-guide__profiles-grid article { background: #fff; border: 1px solid #a9cb24; border-radius: 18px; padding: 22px; }
+.partner-guide__profiles-grid h3 { margin: 0 0 8px; font-size: 1.2rem; }
+.partner-guide__profiles-grid p { margin: 0; color: #4b5149; line-height: 1.55; }
+@media (max-width: 600px) { .partner-guide__profiles-grid { grid-template-columns: 1fr; } }
