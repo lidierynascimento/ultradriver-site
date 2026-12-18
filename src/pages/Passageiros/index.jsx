@@ -5,12 +5,12 @@ export default function Passageiros() {
     <section className="passageiros-hero">
       <div className="passageiros-hero__container">
         <h1 className="passageiros-hero__title">
-          Estar junto também<br />
-          pode ser <strong>confortável.</strong>
+          O diferencial da Ultra Driver é<br />
+          <strong>sua origem.</strong>
         </h1>
 
         <p className="passageiros-hero__description">
-          Escolha como quer viajar: com mais privacidade, mais segurança e grupos que combinam com sua rotina. Aqui, compartilhar a rota não significa perder conforto.
+          Criada por um grupo de motoristas, a Ultra Driver nasceu para oferecer uma mobilidade mais justa, próxima e de qualidade. Nossa proposta é unir respeito, conforto e preços justos, proporcionando uma excelente experiência para o passageiro e valorizando o trabalho de quem dirige.
         </p>
       </div>
     </section>
