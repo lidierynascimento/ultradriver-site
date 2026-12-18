@@ -1,35 +1,34 @@
-﻿import { useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import './style.css'
 
-export default function LegalPageLayout({ eyebrow, title, description, meta, sections, notice }) {
+export default function LegalPageLayout({ eyebrow, title, description, meta, sections }) {
   const [activeId, setActiveId] = useState(sections[0]?.id ?? '')
 
   useEffect(() => {
-    const headings = sections
-      .map((s) => document.getElementById(s.id))
-      .filter(Boolean)
-    if (!headings.length) return
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((e) => e.isIntersecting)
-          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0]
-        if (visible) setActiveId(visible.target.id)
-      },
-      { rootMargin: '-20% 0px -60% 0px', threshold: 0 },
-    )
-    headings.forEach((h) => observer.observe(h))
-    return () => observer.disconnect()
+    const openFromHash = () => {
+      const id = window.location.hash.slice(1)
+      if (!sections.some((section) => section.id === id)) return
+      const section = document.getElementById(id)
+      if (section) {
+        section.open = true
+        setActiveId(id)
+        section.scrollIntoView({ block: 'start' })
+      }
+    }
+    openFromHash()
+    window.addEventListener('hashchange', openFromHash)
+    return () => window.removeEventListener('hashchange', openFromHash)
   }, [sections])
 
-  const handleJump = (e, id) => {
-    e.preventDefault()
-    const el = document.getElementById(id)
-    if (!el) return
-    const offset = 96
-    const top = el.getBoundingClientRect().top + window.scrollY - offset
-    window.scrollTo({ top, behavior: 'smooth' })
+  const handleJump = (event, id) => {
+    event.preventDefault()
+    const section = document.getElementById(id)
+    if (!section) return
+    section.open = true
     setActiveId(id)
+    window.history.replaceState(null, '', '#' + id)
+    section.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    section.querySelector('summary')?.focus({ preventScroll: true })
   }
 
   return (
@@ -50,7 +49,6 @@ export default function LegalPageLayout({ eyebrow, title, description, meta, sec
           ) : null}
         </div>
       </div>
-
       <div className="legal-page__body">
         <div className="legal-page__layout">
           <aside className="legal-page__aside" aria-label="Índice do documento">
@@ -58,12 +56,9 @@ export default function LegalPageLayout({ eyebrow, title, description, meta, sec
               <p className="legal-page__aside-title">Neste documento</p>
               <nav className="legal-page__toc">
                 {sections.map((section, index) => (
-                  <a
-                    key={section.id}
-                    href={`#${section.id}`}
-                    onClick={(e) => handleJump(e, section.id)}
-                    className={`legal-page__toc-link${activeId === section.id ? ' legal-page__toc-link--active' : ''}`}
-                  >
+                  <a key={section.id} href={'#' + section.id}
+                    onClick={(event) => handleJump(event, section.id)}
+                    className={'legal-page__toc-link' + (activeId === section.id ? ' legal-page__toc-link--active' : '')}>
                     <span className="legal-page__toc-num">{String(index + 1).padStart(2, '0')}</span>
                     <span className="legal-page__toc-label">{section.title}</span>
                   </a>
@@ -71,22 +66,16 @@ export default function LegalPageLayout({ eyebrow, title, description, meta, sec
               </nav>
             </div>
           </aside>
-
           <article className="legal-page__content">
-            {notice ? (
-              <details className="legal-page__notice">
-                <summary className="legal-page__notice-summary">Itens pendentes de validação</summary>
-                <div className="legal-page__notice-body">{notice}</div>
-              </details>
-            ) : null}
             {sections.map((section, index) => (
-              <section key={section.id} id={section.id} className="legal-page__section">
-                <div className="legal-page__section-heading">
+              <details key={section.id} id={section.id} className="legal-page__section"
+                onToggle={(event) => { if (event.currentTarget.open) setActiveId(section.id) }}>
+                <summary className="legal-page__section-heading">
                   <span className="legal-page__section-num">{String(index + 1).padStart(2, '0')}</span>
                   <h2 className="legal-page__section-title">{section.title}</h2>
-                </div>
+                </summary>
                 <div className="legal-page__section-body">{section.content}</div>
-              </section>
+              </details>
             ))}
           </article>
         </div>

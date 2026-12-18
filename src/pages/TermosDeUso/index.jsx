@@ -11,7 +11,6 @@ const Ul = ({ items }) => (
   </ul>
 )
 
-const pending = (text) => <span className="legal-page__placeholder">{text}</span>
 
 const sections = [
   {
@@ -401,22 +400,20 @@ const sections = [
             <a href={`mailto:${legalInfo.contacts.supportEmail}`}>{legalInfo.contacts.supportEmail}</a>
           </P>
           <P>
-            <strong>Telefone/WhatsApp:</strong> {pending(legalInfo.contacts.supportPhone)}
+            <strong>Telefone/WhatsApp:</strong> {legalInfo.contacts.supportPhone}
           </P>
           <P>
             <strong>Canal no site:</strong> <a href={legalInfo.contacts.supportUrl}>Fale conosco</a>
           </P>
           <P>
-            <strong>Responsável pela operação:</strong> {pending(legalInfo.platform.legalName)} — CNPJ{' '}
-            {pending(legalInfo.platform.cnpj)}
+            <strong>Responsável pela operação:</strong> {legalInfo.platform.legalName} — CNPJ{' '}
+            {legalInfo.platform.cnpj}
           </P>
         </div>
       </>
     ),
   },
 ]
-
-const notice = <Ul items={legalInfo.pendingConfirmation} />
 
 export default function TermosDeUso() {
   return (
@@ -430,7 +427,6 @@ export default function TermosDeUso() {
         { label: 'Área de atuação', value: legalInfo.platform.cityState },
       ]}
       sections={sections}
-      notice={notice}
     />
   )
 }

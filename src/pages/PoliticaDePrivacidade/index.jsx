@@ -11,7 +11,6 @@ const Ul = ({ items }) => (
   </ul>
 )
 
-const pending = (text) => <span className="legal-page__placeholder">{text}</span>
 
 const sections = [
   {
@@ -26,7 +25,7 @@ const sections = [
         <P>
           Para fins da Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD), o controlador dos dados pessoais tratados
           no âmbito da operação da Plataforma é <strong>{legalInfo.platform.legalName}</strong>, CNPJ{' '}
-          {legalInfo.platform.cnpj}, {legalInfo.platform.address}.
+          {legalInfo.platform.cnpj}, com atuação em {legalInfo.platform.cityState}.
         </P>
         <P>
           A infraestrutura tecnológica da Plataforma é fornecida pela <strong>{legalInfo.technologyProvider.name}</strong>.
@@ -354,21 +353,13 @@ const sections = [
             <a href={`mailto:${legalInfo.contacts.supportEmail}`}>{legalInfo.contacts.supportEmail}</a>
           </P>
           <P>
-            <strong>Canal adicional:</strong> {pending(legalInfo.contacts.privacyChannel)}
-          </P>
-          <P>
-            <strong>Controlador:</strong> {pending(legalInfo.platform.legalName)} — CNPJ {pending(legalInfo.platform.cnpj)}
-          </P>
-          <P>
-            <strong>Endereço:</strong> {pending(legalInfo.platform.address)}
+            <strong>Controlador:</strong> {legalInfo.platform.legalName} — CNPJ {legalInfo.platform.cnpj}
           </P>
         </div>
       </>
     ),
   },
 ]
-
-const notice = <Ul items={legalInfo.pendingConfirmation} />
 
 export default function PoliticaDePrivacidade() {
   return (
@@ -382,7 +373,6 @@ export default function PoliticaDePrivacidade() {
         { label: 'Contato de privacidade', value: legalInfo.contacts.privacyEmail },
       ]}
       sections={sections}
-      notice={notice}
     />
   )
 }

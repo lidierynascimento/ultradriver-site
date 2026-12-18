@@ -3,7 +3,6 @@
     name: 'Ultra Driver',
     legalName: 'UltraDriver Mobilidade',
     cnpj: '34.694.642/0001-50',
-    address: '[Endereço completo — pendente de confirmação]',
     cityState: 'Pará, Brasil',
     area: 'Atuação regional no Estado do Pará (áreas e municípios conforme disponibilidade e cobertura vigente)',
     description:
@@ -18,7 +17,6 @@
     privacyEmail: 'suporte@ultradriver.com.br',
     supportPhone: '(91) 99202-1632',
     supportUrl: '/pagina-04',
-    privacyChannel: '[Canal/formulário de atendimento sobre privacidade — pendente de confirmação]',
   },
   documents: {
     termsUpdatedAt: '16 de dezembro de 2026',
@@ -42,15 +40,4 @@
     biometricNote:
       'O tratamento de dados biométricos poderá ocorrer somente se o recurso correspondente estiver efetivamente habilitado na operação, com informação prévia e base legal adequada.',
   },
-  pendingConfirmation: [
-    'Endereço completo da pessoa jurídica responsável pela operação.',
-    'Confirmação do canal oficial de atendimento, formulário e horários de funcionamento.',
-    'Canal específico para solicitações de privacidade/LGPD e identificação do encarregado (DPO), quando aplicável.',
-    'Áreas de cobertura, municípios atendidos e centrais regionais ativas.',
-    'Categorias e funcionalidades efetivamente habilitadas em cada localidade.',
-    'Regras operacionais de cancelamento, taxas, estornos e prazos praticados.',
-    'Seguradora, número da apólice, coberturas, limites e condições (se houver).',
-    'Dados de fornecedores/operadores de pagamento e tecnologia efetivamente contratados.',
-    'Procedimentos internos de resposta a incidentes e prazos de retenção por categoria de dado.',
-  ],
 }
