@@ -25,7 +25,6 @@ const navItems = [
         label: 'Segurança',
         sublinks: [
           { label: 'Segurança na viagem', to: '/suporte/seguranca/viagem' },
-          { label: 'Segurança para parceiros', to: '/suporte/seguranca/parceiros' },
         ],
       },
       { label: 'Política de Privacidade', to: '/suporte/politica-de-privacidade' },
