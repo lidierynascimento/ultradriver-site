@@ -159,3 +159,23 @@
 @media (min-width: 701px) {
   .partner-modal__visual img { width: 100%; max-height: 58%; margin: auto 0 0; object-fit: contain; object-position: bottom; }
 }
+
+/* Illustration and driver downloads */
+.partner-modal__visual { min-height: 0; }
+.partner-modal__visual .partner-modal__illustration {
+  width: 100%; height: auto; min-height: 0; max-height: 46%;
+  margin: clamp(16px, 3vh, 32px) 0 0;
+  object-fit: contain; object-position: center;
+}
+.partner-modal__stores { width: 100%; margin-top: 10px; }
+.partner-modal__stores p { margin: 0; font-size: 15px; font-weight: 700; color: #253312; }
+.partner-modal__stores .store-badges { justify-content: flex-start; gap: 8px; margin-top: 8px; }
+.partner-modal__stores .store-badges__item { width: min(46%, 155px); }
+@media (max-width: 700px) {
+  .partner-modal__visual { padding: 22px 20px; }
+  .partner-modal__visual .partner-modal__illustration {
+    position: static; width: min(180px, 65%); max-height: 150px; margin: 8px auto 0; align-self: center;
+  }
+  .partner-modal__stores { margin-top: 6px; }
+  .partner-modal__stores .store-badges__item { width: min(42%, 145px); }
+}
