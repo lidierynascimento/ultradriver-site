@@ -3,29 +3,22 @@ import { Leaf, ChevronUp } from 'lucide-react'
 import appStoreIcon from '../../assets/icons/appstore-icon.png'
 import googlePlayIcon from '../../assets/icons/googleplay-icon.png'
 import logoUltraDriver from '../../assets/logo-ultradriver.png'
+import { legalInfo } from '../../data/legalInfo'
 import './style.css'
 
 const institutionalLinks = [
-  { label: 'Quem somos', href: '#' },
-  { label: 'Como funciona', href: '#' },
-  { label: 'Segurança', href: '#' },
-  { label: 'Blog', href: '#' },
-  { label: 'Carreiras', href: '#' },
+  { label: 'Como funciona', href: '/pagina-04' },
 ]
 
 const personalLinks = [
-  { label: 'Baixar o app', href: '#' },
   { label: 'Onde estamos', href: '/onde-estamos' },
-  { label: 'Perguntas frequentes', href: '/suporte/perguntas-frequentes' },
-  { label: 'Fale conosco', href: '#' },
+  { label: 'Dúvidas frequentes', href: '/suporte/perguntas-frequentes' },
   { label: 'Termos de uso', href: '/suporte/termos-de-uso' },
+  { label: 'Fale conosco', href: `mailto:${legalInfo.contacts.supportEmail}` },
 ]
 
 const partnerLinks = [
   { label: 'Seja um parceiro', href: '/parceiros/cadastro' },
-  { label: 'Vantagens', href: '#' },
-  { label: 'Áreas de atuação', href: '/onde-estamos' },
-  { label: 'Central de ajuda', href: '#' },
 ]
 
 const socials = [
