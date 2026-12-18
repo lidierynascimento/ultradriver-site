@@ -222,3 +222,39 @@
     align-self: flex-start;
   }
 }
+
+.partner-modal__visual .partner-modal__illustration {
+  width: 128%;
+  max-width: none;
+  max-height: 57%;
+  margin: 12px -14% 0;
+  flex: 0 1 auto;
+  object-fit: contain;
+}
+.partner-modal__store-icons {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  margin-top: 10px;
+}
+.partner-modal__store-icons a, .partner-modal__store-icons button {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  background: transparent;
+  border: 1px solid rgba(43, 62, 22, .35);
+  border-radius: 50%;
+  color: #192016;
+}
+.partner-modal__store-icons svg { width: 26px; height: 26px; }
+.partner-modal__store-icons a:hover { background: rgba(255, 255, 255, .3); }
+@media (max-width: 700px) {
+  .partner-modal__visual .partner-modal__illustration {
+    width: 100%; max-width: 380px; max-height: 280px;
+    margin: 10px 0 0; align-self: center;
+  }
+}
