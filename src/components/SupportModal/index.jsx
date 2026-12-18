@@ -72,7 +72,8 @@ export default function SupportModal() {
               {[[ 'Motorista', Car ], [ 'Passageiro', UserRound ]].map(([label, Icon]) => (
                 <label key={label} className={role === label ? 'is-selected' : ''}>
                   <input type="radio" name="role" value={label} checked={role === label} onChange={() => setRole(label)} />
-                  <Icon size={19} aria-hidden="true" /> {label}
+                  <span className="support-modal__role-sign" aria-hidden="true"><Icon size={22} strokeWidth={2} /></span>
+                  <span>{label}</span>
                 </label>
               ))}
             </fieldset>
