@@ -451,3 +451,8 @@
     max-width: 190px;
   }
 }
+@media (min-width: 701px) {
+  .footer__top::before {
+    background-position: center calc(100% + clamp(28px, 3vw, 60px));
+  }
+}
