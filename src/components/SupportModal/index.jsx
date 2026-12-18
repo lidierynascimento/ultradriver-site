@@ -85,7 +85,7 @@ export default function SupportModal() {
             </select></label>
             <label>Mensagem<textarea name="message" rows={4} required maxLength={1500} /></label>
             <p className="support-modal__privacy">Consulte nossa <Link to="/suporte/politica-de-privacidade">Política de Privacidade</Link>. Evite incluir senhas ou dados de cartão.</p>
-            <button className="support-modal__submit" type="submit"><Mail size={18} /> Preparar e-mail</button>
+            <button className="support-modal__submit" type="submit"><Mail size={18} /> Enviar</button>
             {prepared && <p role="status">Finalize o envio no seu aplicativo de e-mail. Se ele não abrir, escreva para {legalInfo.contacts.supportEmail}.</p>}
           </form>
         </div>
