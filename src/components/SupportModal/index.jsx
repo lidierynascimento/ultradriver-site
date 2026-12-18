@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
-import { X, Mail, Car, UserRound } from 'lucide-react'
+import { X, Mail, Car, UserRound, MessageSquareText } from 'lucide-react'
 import { legalInfo } from '../../data/legalInfo'
 import illustration from '../../assets/illustrations/suporte.webp'
 import './style.css'
@@ -9,7 +9,7 @@ export function SupportFab() {
   const location = useLocation()
   return (
     <Link className="support-fab" to="/suporte/contato" state={{ backgroundLocation: location }} aria-label="Abrir suporte" title="Fale com o suporte">
-      <img src={illustration} alt="" />
+      <MessageSquareText size={32} strokeWidth={2.5} aria-hidden="true" />
     </Link>
   )
 }
