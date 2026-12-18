@@ -5,49 +5,34 @@
   width: 100%;
   min-height: max(620px, 100svh);
   display: grid;
+  grid-template-columns: minmax(0, 46fr) minmax(0, 54fr);
   align-items: center;
+  gap: clamp(12px, 2vw, 36px);
+  padding: 110px max(24px, calc((100vw - 1440px) / 2)) 48px;
   overflow: hidden;
-  background: #edf4f8;
-}
-
-.home-hero__background {
-  position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(180deg, rgba(245, 249, 251, .42) 0%, rgba(245, 249, 251, .14) 38%, transparent 65%),
-    url('../../assets/illustrations/hero-urban-zoom-out.webp');
-  background-size: 100% 100%, cover;
-  background-position: center, center bottom;
-  background-repeat: no-repeat;
+  background: #faf8f4;
+  border-bottom: 2px solid var(--color-lime);
 }
 
 .home-hero__content {
   position: relative;
   z-index: 1;
-  width: min(1100px, calc(100% - 40px));
-  margin: 0 auto;
-  padding: 0;
-  transform: translateY(-5svh);
+  min-width: 0;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  text-align: center;
+  align-items: flex-start;
+  text-align: left;
 }
 
 .home-hero__title {
   margin: 0;
-  display: block;
-  white-space: nowrap;
-  font-family: 'Poppins', sans-serif;
-  font-style: normal;
-  font-size: clamp(1.25rem, 4vw, 4.2rem);
-  font-weight: 700;
-  line-height: 1.05;
+  font: 700 clamp(2.5rem, 4.1vw, 4.6rem)/1.08 'Poppins', sans-serif;
   letter-spacing: -.045em;
-  color: #232326;
+  color: #161c17;
 }
 
 .home-hero__title strong {
+  display: block;
   color: var(--color-lime);
   -webkit-text-stroke: clamp(2px, .24vw, 3.6px) #111;
   paint-order: stroke fill;
@@ -55,24 +40,24 @@
 }
 
 .home-hero__description {
-  width: min(650px, 100%);
-  margin: 16px auto 0;
-  font: 400 clamp(1rem, 1.2vw, 1.2rem)/1.5 'Poppins', sans-serif;
+  max-width: 580px;
+  margin: 18px 0 0;
+  font: 400 clamp(1rem, 1.2vw, 1.25rem)/1.5 'Poppins', sans-serif;
   color: #414b47;
 }
 
 .home-hero__benefits {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
-  margin: 22px 0 0;
+  justify-content: flex-start;
+  gap: clamp(8px, 1vw, 16px);
+  margin: 24px 0 0;
   padding: 0;
   list-style: none;
 }
 
 .home-hero__benefit {
-  width: 92px;
+  width: 76px;
   min-height: 76px;
   display: flex;
   flex-direction: column;
@@ -104,42 +89,53 @@
 }
 
 .home-hero__store-label {
-  margin-top: 8px;
+  margin: 18px 0 0;
   color: #232326;
   font: 600 18px/1.3 'Poppins', sans-serif;
 }
 
-@media (max-width: 768px) {
-  .home-hero {
-    min-height: 720px;
-    align-items: start;
-  }
-
-  .home-hero__background {
-    background-size: 100% 100%, auto 58%;
-    background-position: center, right bottom;
-  }
-
-  .home-hero__content {
-    width: calc(100% - 28px);
-    padding: 129px 0 32px;
-    transform: none;
-  }
-
-  .home-hero__title {
-    font-size: clamp(1.25rem, 5.1vw, 2.5rem);
-  }
-
-  .home-hero__benefits {
-    gap: 8px;
-  }
-
-  .home-hero__benefit {
-    width: 72px;
-    font-size: 11px;
-  }
+.home-hero .store-badges {
+  justify-content: flex-start;
+  flex-wrap: wrap;
 }
 
+.home-hero__art {
+  min-width: 0;
+  width: 100%;
+  align-self: center;
+}
+
+.home-hero__art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 900px) {
+  .home-hero {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+    gap: 24px;
+    padding: 110px 24px 24px;
+  }
+
+  .home-hero__content, .home-hero__art {
+    width: min(620px, 100%);
+    margin: 0 auto;
+  }
+
+  .home-hero__title { font-size: clamp(2.3rem, 7vw, 3.8rem); }
+}
+
+@media (max-width: 480px) {
+  .home-hero { padding: 100px 16px 20px; gap: 18px; }
+  .home-hero__benefits { gap: 6px; margin-top: 18px; }
+  .home-hero__benefit { width: 62px; font-size: 10px; min-height: 64px; }
+  .home-hero__sign { width: 28px; height: 28px; }
+  .home-hero__sign svg { width: 17px; height: 17px; }
+  .home-hero .store-badges { gap: 8px; }
+}
 
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .home-hero__benefit:hover .home-hero__sign {

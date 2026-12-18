@@ -3,6 +3,7 @@ import { Armchair, LayoutGrid, ShieldCheck, Smartphone, Wallet } from 'lucide-re
 import RegionalCareSection from '../../components/RegionalCareSection';
 import CategorySelectionSection from '../../components/CategorySelectionSection';
 import StoreBadges from '../../components/StoreBadges';
+import heroIllustration from '../../assets/illustrations/hero-home-ultra.webp';
 import './style.css';
 
 const benefits = [
@@ -17,8 +18,6 @@ export default function Home() {
   return (
     <div className="home">
       <section className="home-hero">
-        <div className="home-hero__background" aria-hidden="true" />
-
         <div className="home-hero__content">
           <h1 className="home-hero__title">
             Seu destino,{' '}<strong>sua escolha</strong>
@@ -40,6 +39,10 @@ export default function Home() {
           <p className="home-hero__store-label">Baixe nas lojas</p>
 
           <StoreBadges />
+        </div>
+
+        <div className="home-hero__art" aria-hidden="true">
+          <img src={heroIllustration} alt="" fetchPriority="high" />
         </div>
       </section>
 
