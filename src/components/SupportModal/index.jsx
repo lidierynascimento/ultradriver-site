@@ -50,6 +50,16 @@ export default function SupportModal() {
           <h2>Estamos aqui para ajudar.</h2>
           <p>Conte com a equipe Ultra Driver para orientar você no seu caminho.</p>
           <img src={illustration} alt="" />
+          <div className="support-modal__channels" aria-label="Canais de atendimento">
+            <a href={'mailto:' + legalInfo.contacts.supportEmail}><Mail size={16} aria-hidden="true" /> E-mail</a>
+            <a href={'https://wa.me/55' + legalInfo.contacts.supportPhone.replace(/\D/g, '')} target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M20.5 11.8a8.5 8.5 0 0 1-12.7 7.4L3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 20.5 11.8Z" />
+                <path d="m8.5 8.5 1.5-.3 1.1 2.4-1 1.1a9 9 0 0 0 2.6 2.6l1.1-1 2.4 1.1-.3 1.5c-3.2 1-8.2-4-7.4-7.4Z" />
+              </svg>
+              WhatsApp
+            </a>
+          </div>
         </aside>
         <div className="support-modal__panel">
           <button type="button" className="support-modal__close" onClick={close} aria-label="Fechar suporte"><X size={22} /></button>
