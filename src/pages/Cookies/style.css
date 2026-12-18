@@ -1,0 +1,7 @@
+.cookies-page { padding: clamp(48px, 6vw, 88px) 24px; background: #f7f7ef; color: #192016; }
+.cookies-page__inner { width: min(850px, 100%); margin: auto; }
+.cookies-page__inner > span { font-size: 12px; color: #50651f; font-weight: 700; letter-spacing: .1em; }
+.cookies-page h1 { font: 800 clamp(2.2rem, 5vw, 3.8rem)/1.12 'Poppins', sans-serif; letter-spacing: -.045em; margin: 12px 0 20px; }
+.cookies-page h2 { margin: 32px 0 8px; font-size: 1.4rem; }
+.cookies-page p { color: #495145; line-height: 1.75; }
+.cookies-page a { color: #476500; text-decoration: underline; }

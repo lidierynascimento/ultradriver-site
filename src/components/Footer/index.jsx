@@ -1,9 +1,8 @@
-﻿import { Link } from 'react-router-dom'
+﻿import { Link, useLocation } from 'react-router-dom'
 import { Leaf, ChevronUp } from 'lucide-react'
 import appStoreIcon from '../../assets/icons/appstore-icon.png'
 import googlePlayIcon from '../../assets/icons/googleplay-icon.png'
 import logoUltraDriver from '../../assets/logo-ultradriver.png'
-import { legalInfo } from '../../data/legalInfo'
 import './style.css'
 
 const institutionalLinks = [
@@ -13,8 +12,7 @@ const institutionalLinks = [
 const personalLinks = [
   { label: 'Onde estamos', href: '/onde-estamos' },
   { label: 'Dúvidas frequentes', href: '/suporte/perguntas-frequentes' },
-  { label: 'Termos de uso', href: '/suporte/termos-de-uso' },
-  { label: 'Fale conosco', href: `mailto:${legalInfo.contacts.supportEmail}` },
+  { label: 'Fale conosco', href: '/suporte/contato' },
 ]
 
 const partnerLinks = [
@@ -80,9 +78,14 @@ const socials = [
   },
 ]
 
-const legalLinks = ['Política de Privacidade', 'Termos de Uso', 'Cookies']
+const legalLinks = [
+  { label: 'Política de Privacidade', href: '/suporte/politica-de-privacidade' },
+  { label: 'Termos de Uso', href: '/suporte/termos-de-uso' },
+  { label: 'Cookies', href: '/cookies' },
+]
 
 function Footer() {
+  const location = useLocation()
   return (
     <footer className="footer">
       <div className="footer__top">
@@ -115,7 +118,7 @@ function Footer() {
             <ul>
               {institutionalLinks.map((l) => (
                 <li key={l.label}>
-                  {l.href.startsWith('/') ? <Link to={l.href}>{l.label}</Link> : <a href={l.href}>{l.label}</a>}
+                  {l.href.startsWith('/') ? <Link to={l.href} state={l.href === '/suporte/contato' ? { backgroundLocation: location } : undefined}>{l.label}</Link> : <a href={l.href}>{l.label}</a>}
                 </li>
               ))}
             </ul>
@@ -126,7 +129,7 @@ function Footer() {
             <ul>
               {personalLinks.map((l) => (
                 <li key={l.label}>
-                  {l.href.startsWith('/') ? <Link to={l.href}>{l.label}</Link> : <a href={l.href}>{l.label}</a>}
+                  {l.href.startsWith('/') ? <Link to={l.href} state={l.href === '/suporte/contato' ? { backgroundLocation: location } : undefined}>{l.label}</Link> : <a href={l.href}>{l.label}</a>}
                 </li>
               ))}
             </ul>
@@ -137,7 +140,7 @@ function Footer() {
             <ul>
               {partnerLinks.map((l) => (
                 <li key={l.label}>
-                  {l.href.startsWith('/') ? <Link to={l.href}>{l.label}</Link> : <a href={l.href}>{l.label}</a>}
+                  {l.href.startsWith('/') ? <Link to={l.href} state={l.href === '/suporte/contato' ? { backgroundLocation: location } : undefined}>{l.label}</Link> : <a href={l.href}>{l.label}</a>}
                 </li>
               ))}
             </ul>
@@ -170,10 +173,10 @@ function Footer() {
           </div>
 
           <div className="footer__legal">
-            {legalLinks.map((label, i) => (
+            {legalLinks.map(({ label, href }, i) => (
               <span key={label} className="footer__legal-item">
                 {i > 0 && <span className="footer__legal-sep" aria-hidden="true">|</span>}
-                <a href="#">{label}</a>
+                <Link to={href}>{label}</Link>
               </span>
             ))}
           </div>

@@ -1,0 +1,37 @@
+.support-fab { position: fixed; right: 24px; bottom: 24px; z-index: 90; width: 70px; height: 70px; border: 1px solid #a4c300; border-radius: 18px; background: #c5f000; box-shadow: 0 6px 20px #26330030; display: grid; place-items: center; overflow: hidden; transition: transform .2s ease; }
+.support-fab img { width: 100%; height: 100%; object-fit: contain; }
+.support-fab:hover { transform: translateY(-3px); }
+.support-fab:focus-visible, .support-modal :focus-visible { outline: 3px solid #648300; outline-offset: 3px; }
+.support-modal { position: fixed; inset: 0; margin: auto; padding: 0; width: min(1020px, calc(100vw - 32px)); height: min(760px, calc(100dvh - 32px)); max-width: none; max-height: none; border: 1px solid #dce5ce; border-radius: 26px; background: #fffdf9; color: #192016; overflow: hidden; box-shadow: 0 24px 80px #11181140; font-family: 'Poppins', sans-serif; }
+.support-modal::backdrop { background: #0f170f99; backdrop-filter: blur(4px); }
+.support-modal__layout { display: grid; grid-template-columns: 40% minmax(0, 1fr); height: 100%; }
+.support-modal__visual { background: linear-gradient(155deg, #e9f5bb, #d4ed83); padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; align-items: flex-start; overflow: hidden; }
+.support-modal__visual span, .support-modal__eyebrow { color: #50651f; font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.support-modal__visual h2 { font-size: clamp(28px, 3.4vw, 42px); line-height: 1.12; letter-spacing: -.045em; margin: 12px 0; }
+.support-modal__visual p { line-height: 1.6; color: #405323; margin: 0; }
+.support-modal__visual img { width: 116%; max-height: 60%; object-fit: contain; margin: auto -8% 0; }
+.support-modal__panel { position: relative; padding: 32px clamp(22px, 3vw, 40px); overflow-y: auto; }
+.support-modal__close { position: absolute; top: 16px; right: 16px; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: #eaf0df; }
+.support-modal__panel h2 { margin: 8px 40px 4px 0; font-size: clamp(26px, 3vw, 36px); letter-spacing: -.04em; }
+.support-modal__panel > p:not(.support-modal__eyebrow) { color: #52604a; margin: 0 0 20px; }
+.support-modal form { display: grid; gap: 14px; }
+.support-modal form > label { display: grid; gap: 5px; font-size: 14px; font-weight: 600; }
+.support-modal input:not([type=radio]), .support-modal select, .support-modal textarea { width: 100%; min-width: 0; border: 1px solid #cdd8c1; border-radius: 10px; padding: 10px 12px; background: white; color: #192016; font: inherit; }
+.support-modal textarea { resize: vertical; }
+.support-modal__roles { border: 0; padding: 0; margin: 0; display: flex; gap: 10px; flex-wrap: wrap; }
+.support-modal__roles legend { font-size: 14px; font-weight: 600; margin-bottom: 8px; }
+.support-modal__roles label { display: flex; align-items: center; gap: 7px; padding: 10px 14px; border: 1px solid #cdd8c1; border-radius: 12px; cursor: pointer; font-size: 14px; }
+.support-modal__roles .is-selected { background: #e4f5ac; border-color: #829f1a; }
+.support-modal__roles input { accent-color: #648300; }
+.support-modal__privacy { font-size: 12px; color: #52604a; line-height: 1.5; margin: 0; }
+.support-modal__privacy a { text-decoration: underline; }
+.support-modal__submit { justify-self: start; display: flex; align-items: center; gap: 8px; border-radius: 999px; background: #c5f000; padding: 12px 20px; font-weight: 700; }
+@media (max-width: 700px) {
+  .support-modal { overflow-y: auto; }
+  .support-modal__layout { display: block; height: auto; }
+  .support-modal__visual { padding: 20px; }
+  .support-modal__visual img { width: min(200px, 65%); max-height: 150px; margin: 8px auto 0; }
+  .support-modal__panel { overflow: visible; padding: 20px; }
+  .support-fab { right: 16px; bottom: 16px; width: 58px; height: 58px; border-radius: 15px; }
+}
+@media (prefers-reduced-motion: reduce) { .support-fab { transition: none; } }

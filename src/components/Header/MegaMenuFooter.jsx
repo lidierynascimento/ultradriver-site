@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 
 function WhatsAppIcon() {
   return (
@@ -54,6 +54,7 @@ const socials = [
 ]
 
 export function MegaMenuFooter() {
+  const location = useLocation()
   return (
     <div className="header__mega-footer">
       {socials.map(({ label, svg }) => (
@@ -65,7 +66,7 @@ export function MegaMenuFooter() {
       <span aria-hidden className="header__mega-divider" />
       <span className="header__mega-help">
         <Link to="/suporte/perguntas-frequentes">Perguntas frequentes</Link>
-        <Link to="/pagina-04">Falar com o suporte</Link>
+        <Link to="/suporte/contato" state={{ backgroundLocation: location }}>Falar com o suporte</Link>
       </span>
     </div>
   )
