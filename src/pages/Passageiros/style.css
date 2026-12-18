@@ -71,3 +71,36 @@
     line-height: 1.65;
   }
 }
+
+.passageiros-proposta {
+  padding: clamp(48px, 8vw, 112px) 24px;
+  border-top: 2px solid var(--color-lime);
+  background: #f5f7ed;
+}
+
+.passageiros-proposta__container {
+  width: min(1100px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 6vw, 88px);
+}
+
+.passageiros-proposta__title {
+  font: 700 clamp(1.9rem, 3.5vw, 3.4rem)/1.15 'Poppins', sans-serif;
+  letter-spacing: -.04em;
+  color: var(--color-charcoal);
+}
+
+.passageiros-proposta__description {
+  margin: 0;
+  font: 400 clamp(1rem, 1.35vw, 1.2rem)/1.7 'Poppins', sans-serif;
+  text-align: justify;
+  color: var(--color-muted);
+}
+
+@media (max-width: 768px) {
+  .passageiros-proposta { padding: 44px 20px 56px; }
+  .passageiros-proposta__container { grid-template-columns: 1fr; gap: 16px; }
+}
