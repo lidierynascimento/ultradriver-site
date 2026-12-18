@@ -1,16 +1,18 @@
-import PassengerComfortSection from '../../components/PassengerComfortSection';
-import CategorySelectionSection from '../../components/CategorySelectionSection';
 import './style.css';
 
 export default function Passageiros() {
   return (
-    <div className="passageiros-page">
-      <div className="passageiros-page__intro container">
-        <h1>Passageiros</h1>
-        <p>Conheça as opções de mobilidade da Ultra Driver para o seu trajeto.</p>
+    <section className="passageiros-hero">
+      <div className="passageiros-hero__container">
+        <h1 className="passageiros-hero__title">
+          Estar junto também<br />
+          pode ser <strong>confortável.</strong>
+        </h1>
+
+        <p className="passageiros-hero__description">
+          Escolha como quer viajar: com mais privacidade, mais segurança e grupos que combinam com sua rotina. Aqui, compartilhar a rota não significa perder conforto.
+        </p>
       </div>
-      <PassengerComfortSection standalone />
-      <CategorySelectionSection showDriverCta={false} />
-    </div>
+    </section>
   );
 }
