@@ -1,5 +1,5 @@
 import { ChevronDown, MapPin } from 'lucide-react';
-import paraIllustration from '../../assets/illustrations/para-carro.webp';
+import paraIllustration from '../../assets/illustrations/para-mapa.webp';
 import './style.css';
 
 const cities = ['Belém', 'Ananindeua'];
@@ -19,7 +19,7 @@ export default function OndeEstamos() {
             <ul>{cities.map((city) => <li key={city}>{city}</li>)}</ul>
           </details>
           <div className="onde-estamos__art">
-            <img src={paraIllustration} alt="Ilustração estilizada do Pará com um carro" />
+            <img src={paraIllustration} alt="Mapa do Brasil com o Pará destacado em verde" />
           </div>
         </div>
       </div>
