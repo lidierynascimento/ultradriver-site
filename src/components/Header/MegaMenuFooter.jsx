@@ -64,7 +64,7 @@ export function MegaMenuFooter() {
       ))}
       <span aria-hidden className="header__mega-divider" />
       <span className="header__mega-help">
-        <Link to="/pagina-04">Perguntas frequentes</Link>
+        <Link to="/suporte/perguntas-frequentes">Perguntas frequentes</Link>
         <Link to="/pagina-04">Falar com o suporte</Link>
       </span>
     </div>
