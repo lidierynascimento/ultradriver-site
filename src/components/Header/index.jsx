@@ -15,7 +15,6 @@ const navItems = [
     links: [
       { label: 'Cadastro', to: '/parceiros/cadastro' },
       { label: 'Como funciona', to: '/pagina-04' },
-      { label: 'Demanda', to: '/grupos' },
     ],
   },
   { to: '/onde-estamos', label: 'Onde estamos' },
