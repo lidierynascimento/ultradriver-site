@@ -13,7 +13,7 @@ const navItems = [
   {
     label: 'Parceiros',
     links: [
-      { label: 'Cadastro', to: '/pagina-04' },
+      { label: 'Cadastro', to: '/parceiros/cadastro' },
       { label: 'Como funciona', to: '/pagina-04' },
       { label: 'Demanda', to: '/grupos' },
     ],
@@ -36,7 +36,8 @@ const navItems = [
 ]
 
 function Header() {
-  const { pathname } = useLocation()
+  const location = useLocation()
+  const { pathname } = location
   const [openMega, setOpenMega] = useState(null)
   const [hoverLabel, setHoverLabel] = useState(null)
   const [mobileOpen, setMobileOpen] = useState(false)
@@ -177,7 +178,7 @@ function Header() {
           </div>
 
           <div className="header__actions">
-            <Link to="/pagina-04" className="header__partner-cta" onClick={closeMenu}>
+            <Link to="/parceiros/cadastro" state={{ backgroundLocation: location }} className="header__partner-cta" onClick={closeMenu}>
               Quero ser parceiro
             </Link>
             <button
@@ -214,7 +215,7 @@ function Header() {
                         ))}
                       </div>
                     ) : (
-                      <Link key={link.label} to={link.to} onClick={closeMenu} className="header__mega-link">
+                      <Link key={link.label} to={link.to} state={link.to === '/parceiros/cadastro' ? { backgroundLocation: location } : undefined} onClick={closeMenu} className="header__mega-link">
                         {link.label}
                       </Link>
                     ),
@@ -281,7 +282,7 @@ function Header() {
                             ))}
                           </div>
                         ) : (
-                          <Link key={link.label} to={link.to} onClick={closeMenu} className="header__mobile-sub">
+                          <Link key={link.label} to={link.to} state={link.to === '/parceiros/cadastro' ? { backgroundLocation: location } : undefined} onClick={closeMenu} className="header__mobile-sub">
                             {link.label}
                           </Link>
                         ),

@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
 import Header from './components/Header'
 import Footer from './components/Footer'
 import Home from './pages/Home'
@@ -8,13 +8,18 @@ import OndeEstamos from './pages/OndeEstamos'
 import Pagina04 from './pages/Pagina04'
 import TermosDeUso from './pages/TermosDeUso'
 import PoliticaDePrivacidade from './pages/PoliticaDePrivacidade'
+import PartnerRegistration from './pages/PartnerRegistration'
 
-function App() {
+function SiteRoutes() {
+  const location = useLocation()
+  const isRegistration = location.pathname === '/parceiros/cadastro'
+  const background = isRegistration ? location.state?.backgroundLocation : null
+
   return (
-    <BrowserRouter>
+    <>
       <Header />
       <main>
-        <Routes>
+        <Routes location={background || location}>
           <Route path="/" element={<Home />} />
           <Route path="/onde-estamos" element={<OndeEstamos />} />
           <Route path="/passageiros" element={<Passageiros />} />
@@ -22,11 +27,17 @@ function App() {
           <Route path="/suporte/termos-de-uso" element={<TermosDeUso />} />
           <Route path="/suporte/politica-de-privacidade" element={<PoliticaDePrivacidade />} />
           <Route path="/pagina-04" element={<Pagina04 />} />
+          <Route path="/parceiros/cadastro" element={<Home />} />
         </Routes>
       </main>
       <Footer />
-    </BrowserRouter>
+      {isRegistration && <PartnerRegistration />}
+    </>
   )
+}
+
+function App() {
+  return <BrowserRouter><SiteRoutes /></BrowserRouter>
 }
 
 export default App

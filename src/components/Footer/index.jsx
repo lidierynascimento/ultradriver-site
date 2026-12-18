@@ -22,7 +22,7 @@ const personalLinks = [
 ]
 
 const partnerLinks = [
-  { label: 'Seja um parceiro', href: '#' },
+  { label: 'Seja um parceiro', href: '/parceiros/cadastro' },
   { label: 'Vantagens', href: '#' },
   { label: 'Áreas de atuação', href: '/onde-estamos' },
   { label: 'Central de ajuda', href: '#' },
