@@ -7,7 +7,7 @@ const steps = [
   { icon: Truck, title: 'Escolha seu perfil', description: 'Escolha atuar como entregador ou motorista de passageiros.', categories: 'Categorias de atuação: selecione as opções disponíveis para seu veículo e sua região.' },
   { icon: ShieldCheck, title: 'Análise e aprovação', description: 'Seus dados e documentos passam por uma análise para liberação do cadastro.' },
   { icon: Wallet, title: 'Sistema de créditos', description: 'Adicione créditos à sua conta e acompanhe seu saldo pelo aplicativo.' },
-  { icon: CreditCard, title: 'Receba no Pix ou cartão', description: 'Ofereça ao passageiro opções práticas de pagamento para a viagem.' },
+  { icon: CreditCard, title: 'Receba no Pix, cartão ou dinheiro', description: 'Receba o pagamento das viagens por Pix, cartão ou dinheiro.' },
   { icon: MapPin, title: 'Direcione corridas', description: 'Direcione suas corridas e seja favoritado pelos passageiros.' },
   { icon: Umbrella, title: 'Seguro de viagens', description: 'Conte com seguro de viagens, conforme as coberturas e condições da apólice.' },
 ]
