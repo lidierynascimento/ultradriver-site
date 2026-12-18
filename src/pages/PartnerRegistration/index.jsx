@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, Check, X } from 'lucide-react';
+import StoreBadges from '../../components/StoreBadges';
 import illustration from '../../assets/illustrations/partner-registration.webp';
 import './style.css';
 
@@ -190,7 +191,11 @@ export default function PartnerRegistration() {
           <p className="partner-modal__eyebrow">Ultra Driver · Parceiros</p>
           <h2>Seu caminho começa aqui.</h2>
           <p>Faça parte de uma mobilidade criada por motoristas.</p>
-          <img src={illustration} alt="" />
+          <img className="partner-modal__illustration" src={illustration} alt="" />
+          <div className="partner-modal__stores">
+            <p>Baixar app motorista</p>
+            <StoreBadges driver />
+          </div>
         </aside>
         <div className="partner-modal__form-panel">
           <button type="button" className="partner-modal__close" aria-label="Fechar cadastro" onClick={close}><X size={22} /></button>
