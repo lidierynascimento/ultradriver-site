@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, Check, X } from 'lucide-react';
-import StoreBadges from '../../components/StoreBadges';
 import illustration from '../../assets/illustrations/partner-registration.webp';
 import './style.css';
 
@@ -74,6 +73,36 @@ const documents = [
   { name: 'crlv', label: 'CRLV do veículo', hint: 'Imagem ou PDF do documento do veículo.' },
   { name: 'photo', label: 'Foto de perfil (opcional)', hint: 'Imagem do rosto, se desejar adicionar.', optional: true },
 ];
+
+function DriverStoreLinks() {
+  const stores = [
+    { name: 'App Store', url: import.meta.env.VITE_DRIVER_APP_STORE_URL, icon: 'apple' },
+    { name: 'Google Play', url: import.meta.env.VITE_DRIVER_GOOGLE_PLAY_URL, icon: 'play' },
+  ];
+  return (
+    <div className="partner-modal__store-icons">
+      {stores.map(({ name, url, icon }) => {
+        const graphic = icon === 'apple' ? (
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+            <path d="M17.1 12.4c0-2 1.6-3 1.7-3.1-1-1.5-2.6-1.7-3.2-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.9-3-.8-1.6 0-3 1-3.8 2.4-1.6 2.8-.4 7 1.1 9.2.8 1.1 1.7 2.3 2.9 2.2 1.1 0 1.6-.7 3.1-.7s1.9.7 3.1.7 2-1.1 2.7-2.2c.9-1.2 1.3-2.4 1.3-2.5-.1 0-2.4-.9-2.4-4.3ZM14.7 6c.6-.8 1.1-1.9 1-3-.9.1-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.5 2.8-1.4Z" />
+          </svg>
+        ) : (
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#00c9fc" d="M3 2.5 14.3 12 3 21.5Z" />
+            <path fill="#00df78" d="M3 2.5 17.5 10l-3.2 2Z" />
+            <path fill="#ffce00" d="m14.3 12 3.2-2 3.5 1.9c.7.4.7.8 0 1.2L17.5 15Z" />
+            <path fill="#ff4157" d="M3 21.5 14.3 12l3.2 3Z" />
+          </svg>
+        );
+        return url && /^https:\/\//i.test(url) ? (
+          <a key={name} href={url} target="_blank" rel="noopener noreferrer" aria-label={name} title={name}>{graphic}</a>
+        ) : (
+          <button key={name} type="button" disabled aria-label={name} title={name}>{graphic}</button>
+        );
+      })}
+    </div>
+  );
+}
 
 export default function PartnerRegistration() {
   const dialogRef = useRef(null);
@@ -194,7 +223,7 @@ export default function PartnerRegistration() {
           <img className="partner-modal__illustration" src={illustration} alt="" />
           <div className="partner-modal__stores">
             <p>Baixar app motorista</p>
-            <StoreBadges driver />
+            <DriverStoreLinks />
           </div>
         </aside>
         <div className="partner-modal__form-panel">
