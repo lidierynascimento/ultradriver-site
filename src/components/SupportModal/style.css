@@ -53,3 +53,18 @@
 @media (max-width: 700px) {
   .support-modal__visual img { margin: 8px auto 0; max-height: 150px; }
 }
+
+.support-modal__roles { gap: 18px; }
+.support-modal__roles label {
+  position: relative; flex-direction: column; justify-content: center; gap: 12px;
+  padding: 12px 18px; border: 1px solid transparent; border-radius: 14px;
+}
+.support-modal__roles input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.support-modal__roles label:has(input:focus-visible) { outline: 2px solid #526b00; outline-offset: 3px; }
+.support-modal__role-sign {
+  width: 40px; height: 40px; display: grid; place-items: center;
+  background: #c5f000; border: 2px solid #171b12; border-radius: 7px;
+  transform: rotate(45deg); box-shadow: 0 3px 0 #171b12;
+}
+.support-modal__role-sign svg { transform: rotate(-45deg); }
+.support-modal__roles .is-selected { background: #eff7d3; border-color: #829f1a; }
