@@ -179,3 +179,20 @@
   .partner-modal__stores { margin-top: 6px; }
   .partner-modal__stores .store-badges__item { width: min(42%, 145px); }
 }
+
+.partner-modal__stores .store-badges {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  margin: 8px 0 0;
+  padding: 0;
+}
+.partner-modal__stores .store-badges__item {
+  flex: 0 1 140px;
+  width: 140px;
+  min-width: 0;
+  margin: 0;
+}
+.partner-modal__stores .store-badges__item img { object-position: left center; }
