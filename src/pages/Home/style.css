@@ -17,7 +17,7 @@
   z-index: 1;
   width: min(43vw, 700px);
   min-width: 0;
-  margin-left: clamp(32px, 5.5vw, 110px);
+  margin-left: calc(clamp(32px, 5.5vw, 110px) + clamp(0px, (100vw - 1000px) * .11, 110px));
   display: flex;
   flex-direction: column;
   align-items: flex-start;
