@@ -55,8 +55,8 @@
   align-items: center;
   padding: 7px 14px;
   border-radius: 8px;
-  font-size: 13.5px;
-  font-weight: 600;
+  font-size: 15px;
+  font-weight: 700;
   color: var(--color-text);
   transition: background-color 0.15s ease, color 0.15s ease;
 }
@@ -403,8 +403,8 @@ body:has(.home-hero) .header {
   border-radius: 999px;
   background: var(--color-lime);
   color: var(--color-charcoal);
-  font-size: 13px;
-  font-weight: 700;
+  font-size: 14px;
+  font-weight: 800;
   white-space: nowrap;
   transition: background-color .2s ease;
 }
@@ -422,6 +422,6 @@ body:has(.home-hero) .header {
   .header__inner { gap: 6px; padding: 6px 8px; }
   .header__logo-mark { width: clamp(94px, 29vw, 160px); flex: 0 1 auto; }
   .header__actions { gap: 4px; }
-  .header__partner-cta { min-height: 32px; padding: 0 8px; font-size: 11px; }
+  .header__partner-cta { min-height: 32px; padding: 0 8px; font-size: 12px; }
   .header__toggle { width: 32px; height: 32px; }
 }
