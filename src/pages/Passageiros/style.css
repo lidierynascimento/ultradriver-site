@@ -2,9 +2,8 @@
 
 .passageiros-hero {
   display: grid;
-  place-items: center;
-  min-height: calc(100svh - var(--header-height) - 48px);
-  padding: 64px 24px 96px;
+  justify-items: center;
+  padding: clamp(56px, 6vw, 90px) 24px 64px;
   background: var(--color-background);
 }
 
@@ -37,14 +36,13 @@
   font-size: clamp(1rem, 1.35vw, 1.2rem);
   font-weight: 400;
   line-height: 1.7;
-  text-align: justify;
+  text-align: center;
   color: var(--color-muted);
 }
 
 @media (max-width: 768px) {
   .passageiros-hero {
-    min-height: auto;
-    padding: 96px 20px 112px;
+    padding: 48px 20px 40px;
   }
 
   .passageiros-hero__title {
@@ -58,7 +56,7 @@
 
 @media (max-width: 480px) {
   .passageiros-hero {
-    padding: 80px 18px 96px;
+    padding: 40px 16px 32px;
   }
 
   .passageiros-hero__title {
@@ -103,4 +101,118 @@
 @media (max-width: 768px) {
   .passageiros-proposta { padding: 44px 20px 56px; }
   .passageiros-proposta__container { grid-template-columns: 1fr; gap: 16px; }
+}
+
+.benefits-wheel {
+  position: relative;
+  width: min(820px, 100%);
+  aspect-ratio: 820 / 540;
+  margin: clamp(64px, 8vw, 120px) auto 0;
+  color: var(--color-charcoal);
+}
+.benefits-wheel__spokes {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  stroke: #9bc600;
+  stroke-width: 2;
+}
+.benefits-wheel__ring {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 26.83%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+}
+.benefits-wheel__segments {
+  width: 100%;
+  height: 100%;
+  transition: transform .7s ease;
+}
+.benefits-wheel:hover .benefits-wheel__segments { transform: rotate(12deg); }
+.benefits-wheel__center {
+  position: absolute;
+  text-align: center;
+  font: 600 clamp(12px, 1.3vw, 17px)/1.35 'Poppins', sans-serif;
+  color: #315313;
+}
+.benefits-wheel__signs { list-style: none; padding: 0; margin: 0; }
+.benefits-wheel__item {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: 44px;
+  height: 44px;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+}
+.benefits-wheel__sign {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  background: var(--color-lime);
+  border: 2px solid #26351a;
+  border-radius: 6px;
+  transform: rotate(45deg);
+  box-shadow: 0 4px 10px rgba(47, 65, 18, .12);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.benefits-wheel__sign svg { width: 23px; height: 23px; transform: rotate(-45deg); }
+.benefits-wheel__item:hover .benefits-wheel__sign {
+  transform: rotate(45deg) scale(1.1);
+  box-shadow: 0 6px 16px rgba(47, 65, 18, .2);
+}
+.benefits-wheel__label {
+  position: absolute;
+  width: max-content;
+  max-width: 170px;
+  font: 600 15px/1.3 'Poppins', sans-serif;
+}
+.benefits-wheel__item--top .benefits-wheel__label { bottom: calc(100% + 13px); }
+.benefits-wheel__item--bottom .benefits-wheel__label { top: calc(100% + 13px); }
+.benefits-wheel__item--left .benefits-wheel__label { right: calc(100% + 15px); text-align: right; }
+.benefits-wheel__item--right .benefits-wheel__label { left: calc(100% + 15px); }
+
+@keyframes wheel-arrive {
+  from { opacity: 0; transform: rotate(-35deg) scale(.9); }
+  to { opacity: 1; transform: rotate(0) scale(1); }
+}
+@keyframes sign-arrive {
+  from { opacity: 0; transform: translate(-50%, -50%) scale(.75); }
+  to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+}
+@media (max-width: 760px) {
+  .benefits-wheel { aspect-ratio: auto; display: flex; flex-direction: column; align-items: center; gap: 24px; }
+  .benefits-wheel__spokes { display: none; }
+  .benefits-wheel__ring { position: relative; left: auto; top: auto; transform: none; width: 180px; }
+  .benefits-wheel__signs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; width: 100%; }
+  .benefits-wheel__item { position: static; width: auto; height: auto; transform: none; display: flex; flex-direction: column; gap: 10px; padding: 8px 2px; }
+  .benefits-wheel__sign { width: 32px; height: 32px; }
+  .benefits-wheel__sign svg { width: 18px; height: 18px; }
+  .benefits-wheel__label { position: static; width: auto; text-align: center !important; font-size: 13px; }
+  @keyframes sign-arrive {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .benefits-wheel__segments, .benefits-wheel__item { animation: none; }
+  .benefits-wheel__segments, .benefits-wheel__sign { transition: none; }
+  .benefits-wheel:hover .benefits-wheel__segments { transform: none; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .benefits-wheel.is-visible .benefits-wheel__segments {
+    animation: wheel-arrive .9s ease-out;
+  }
+  .benefits-wheel.is-visible .benefits-wheel__item {
+    animation: sign-arrive .55s ease-out both;
+    animation-delay: var(--delay);
+  }
 }
