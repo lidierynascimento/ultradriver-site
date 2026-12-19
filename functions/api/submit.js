@@ -20,14 +20,31 @@ export async function onRequestPost({ request, env }) {
   if (!origin || origin !== new URL(request.url).origin) return respond(403, 'Origem inválida.');
   if (!env.RESEND_API_KEY || !env.EMAIL_FROM) return respond(503, 'Envio ainda não configurado.');
   const length = Number(request.headers.get('Content-Length') || 0);
-  if (!length || length > 7 * 1024 * 1024) return respond(413, 'Tamanho de envio inválido.');
+  if (length > 7 * 1024 * 1024) return respond(413, 'Tamanho de envio inválido.');
   // The optional Cloudflare rate-limit binding must be configured for production.
   if (env.FORM_RATE_LIMITER) {
     const result = await env.FORM_RATE_LIMITER.limit({ key: request.headers.get('CF-Connecting-IP') || 'unknown' });
     if (!result.success) return respond(429, 'Tente novamente mais tarde.');
   }
   try {
-    const form = await request.formData();
+    const reader = request.body?.getReader();
+    if (!reader) return respond(400, 'Envio vazio.');
+    const chunks = [];
+    let size = 0;
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      size += value.byteLength;
+      if (size > 7 * 1024 * 1024) {
+        await reader.cancel();
+        return respond(413, 'Tamanho de envio inválido.');
+      }
+      chunks.push(value);
+    }
+    const bytes = new Uint8Array(size);
+    let offset = 0;
+    for (const chunk of chunks) { bytes.set(chunk, offset); offset += chunk.byteLength; }
+    const form = await new Response(bytes, { headers: { 'Content-Type': request.headers.get('Content-Type') || '' } }).formData();
     const kind = clean(form.get('kind'));
     const attachments = [];
     let subject, replyTo, lines;
