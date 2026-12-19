@@ -46,7 +46,7 @@ export default function SupportModal() {
       form.reset()
       setRole('Motorista')
     } catch {
-      setStatus('Não foi possível enviar. Tente novamente ou escreva para ultradrive.app@gmail.com.')
+      setStatus('Não foi possível enviar sua mensagem. Tente novamente em alguns instantes.')
     } finally {
       setSending(false)
     }
