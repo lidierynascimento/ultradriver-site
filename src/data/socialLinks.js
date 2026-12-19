@@ -1,0 +1,4 @@
+export const socialLinks = {
+  Facebook: 'https://www.facebook.com/profile.php?id=61597455823866',
+  Instagram: 'https://www.instagram.com/ultradriver.app/',
+}

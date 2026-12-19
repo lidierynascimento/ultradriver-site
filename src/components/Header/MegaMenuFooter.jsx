@@ -1,3 +1,4 @@
+import { socialLinks } from '../../data/socialLinks'
 import { Link, useLocation } from 'react-router-dom'
 
 function WhatsAppIcon() {
@@ -58,10 +59,17 @@ export function MegaMenuFooter() {
   return (
     <div className="header__mega-footer">
       {socials.map(({ label, svg }) => (
-        <span key={label} className="header__social-pill">
-          {svg}
-          {label}
-        </span>
+        socialLinks[label] ? (
+          <a key={label} className="header__social-pill" href={socialLinks[label]} target="_blank" rel="noopener noreferrer">
+            {svg}
+            {label}
+          </a>
+        ) : (
+          <span key={label} className="header__social-pill">
+            {svg}
+            {label}
+          </span>
+        )
       ))}
       <span aria-hidden className="header__mega-divider" />
       <span className="header__mega-help">

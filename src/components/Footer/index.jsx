@@ -1,3 +1,4 @@
+import { socialLinks } from '../../data/socialLinks'
 ﻿import { Link, useLocation } from 'react-router-dom'
 import { Leaf, ChevronUp } from 'lucide-react'
 import appStoreIcon from '../../assets/icons/appstore-icon.png'
@@ -103,7 +104,9 @@ function Footer() {
               {socials.map(({ label, svg }) => (
                 <a
                   key={label}
-                  href="#"
+                  href={socialLinks[label] || "#"}
+                  target={socialLinks[label] ? "_blank" : undefined}
+                  rel={socialLinks[label] ? "noopener noreferrer" : undefined}
                   className={`footer__social${label === 'WhatsApp' ? ' footer__social-whatsapp' : ''}`}
                   aria-label={label}
                 >
