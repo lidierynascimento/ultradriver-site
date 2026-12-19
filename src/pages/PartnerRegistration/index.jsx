@@ -147,10 +147,10 @@ export default function PartnerRegistration() {
   const selectFile = (name, event) => {
     const file = event.target.files?.[0];
     if (!file) return;
-    if (file.size > 5 * 1024 * 1024 || !['image/jpeg', 'image/png', 'image/webp', 'application/pdf'].includes(file.type) || (name === 'photo' && !file.type.startsWith('image/'))) {
+    if (file.size > 2 * 1024 * 1024 || !['image/jpeg', 'image/png', 'image/webp', 'application/pdf'].includes(file.type) || (name === 'photo' && !file.type.startsWith('image/'))) {
       event.target.value = '';
       setFiles((previous) => ({ ...previous, [name]: null }));
-      setError('Use um arquivo permitido de até 5 MB.');
+      setError('Use um arquivo permitido de até 2 MB.');
       return;
     }
     setFiles((previous) => ({ ...previous, [name]: file }));
@@ -188,12 +188,9 @@ export default function PartnerRegistration() {
     }
     if (step < steps.length - 1) { setStep(step + 1); return; }
     if (!files.cnh || !files.crlv || !consent) { setError('Anexe os documentos obrigatórios e aceite os termos.'); return; }
-    const endpoint = import.meta.env.VITE_PARTNER_REGISTRATION_URL;
-    if (!endpoint || !(/^(https:\/\/|\/(?!\/))/.test(endpoint))) {
-      setError('O envio online ainda não está disponível. Seus dados não foram enviados.');
-      return;
-    }
+    const endpoint = '/api/submit';
     const body = new FormData();
+    body.append('kind', 'partner');
     Object.entries(values).forEach(([key, value]) => body.append(key, value));
     Object.entries(files).forEach(([key, file]) => { if (file) body.append(key, file); });
     body.append('consent', 'true');
@@ -253,7 +250,7 @@ export default function PartnerRegistration() {
                   )) : documents.map((doc) => (
                     <label className="partner-field partner-field--wide partner-field--file" key={doc.name}>
                       <span>{doc.label}</span>
-                      <small>{doc.hint} Até 5 MB.</small>
+                      <small>{doc.hint} Até 2 MB.</small>
                       <input type="file" accept={doc.name === 'photo' ? 'image/jpeg,image/png,image/webp' : 'image/jpeg,image/png,image/webp,application/pdf'}
                         required={!doc.optional && !files[doc.name]} onChange={(event) => selectFile(doc.name, event)} />
                       {files[doc.name] && <small>Selecionado: {files[doc.name].name}</small>}
