@@ -1,6 +1,6 @@
 # Envio de formulários
 
-O suporte e o cadastro de motorista encaminham dados para ultradrive.app@gmail.com pela função /api/submit do Cloudflare Pages. O cadastro inclui CNH, CRLV e foto opcional como anexos, até 2 MB por arquivo. A resposta ao e-mail pode ser enviada ao endereço informado pelo usuário.
+O suporte e o cadastro de motorista encaminham dados para suporte@ultradriver.com.br pela função /api/submit do Cloudflare Pages. O cadastro inclui CNH, CRLV e foto opcional como anexos, até 2 MB por arquivo. A resposta ao e-mail pode ser enviada ao endereço informado pelo usuário.
 
 ## Configuração
 
