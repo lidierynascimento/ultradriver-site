@@ -1,4 +1,4 @@
-const recipient = 'ultradrive.app@gmail.com';
+const recipient = 'suporte@ultradriver.com.br';
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const respond = (status, message) => Response.json({ message }, { status, headers: { 'Cache-Control': 'no-store' } });
 const personal = {
