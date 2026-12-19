@@ -76,8 +76,11 @@
   object-position: center;
 }
 
+.ride-category__image img.ride-category__vehicle--moto,
 .ride-category__image img.ride-category__vehicle--delivery {
-  transform: scale(.9);
+  width: 78%;
+  height: 68%;
+  object-fit: contain;
 }
 
 .ride-category__body {

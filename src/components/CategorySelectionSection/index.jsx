@@ -36,6 +36,7 @@ const rideCategories = [
     title: 'Moto',
     description: 'Uma alternativa prática para deslocamentos individuais.',
     image: motoImage,
+    imageClassName: 'ride-category__vehicle--moto',
     alt: 'Motocicleta urbana preta com detalhes verde-limão',
   },
   {
