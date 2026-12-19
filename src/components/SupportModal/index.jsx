@@ -19,7 +19,8 @@ export default function SupportModal() {
   const location = useLocation()
   const navigate = useNavigate()
   const [role, setRole] = useState('Motorista')
-  const [prepared, setPrepared] = useState(false)
+  const [status, setStatus] = useState('')
+  const [sending, setSending] = useState(false)
 
   useEffect(() => {
     const dialog = ref.current
@@ -31,13 +32,24 @@ export default function SupportModal() {
 
   const close = () => location.state?.backgroundLocation ? navigate(-1) : navigate('/', { replace: true })
 
-  const submit = (event) => {
+  const submit = async (event) => {
     event.preventDefault()
-    const data = new FormData(event.currentTarget)
-    const subject = 'Suporte Ultra Driver · ' + role + ' · ' + data.get('subject')
-    const body = ['Perfil: ' + role, 'Nome: ' + data.get('name'), 'E-mail: ' + data.get('email'), '', data.get('message')].join('\n')
-    window.location.href = 'mailto:' + legalInfo.contacts.supportEmail + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body)
-    setPrepared(true)
+    const form = event.currentTarget
+    const data = new FormData(form)
+    data.set('kind', 'support')
+    setSending(true)
+    setStatus('')
+    try {
+      const response = await fetch('/api/submit', { method: 'POST', body: data })
+      if (!response.ok) throw new Error('Falha no envio')
+      setStatus('Mensagem enviada ao suporte.')
+      form.reset()
+      setRole('Motorista')
+    } catch {
+      setStatus('Não foi possível enviar. Tente novamente ou escreva para ultradrive.app@gmail.com.')
+    } finally {
+      setSending(false)
+    }
   }
 
   return (
@@ -86,8 +98,8 @@ export default function SupportModal() {
             </select></label>
             <label>Mensagem<textarea name="message" rows={4} required maxLength={1500} /></label>
             <p className="support-modal__privacy">Consulte nossa <Link to="/suporte/politica-de-privacidade">Política de Privacidade</Link>. Evite incluir senhas ou dados de cartão.</p>
-            <button className="support-modal__submit" type="submit"><Mail size={18} /> Enviar</button>
-            {prepared && <p role="status">Finalize o envio no seu aplicativo de e-mail. Se ele não abrir, escreva para {legalInfo.contacts.supportEmail}.</p>}
+            <button className="support-modal__submit" type="submit" disabled={sending}><Mail size={18} /> {sending ? 'Enviando…' : 'Enviar'}</button>
+            {status && <p role="status">{status}</p>}
           </form>
         </div>
       </div>
